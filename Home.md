@@ -1,1 +1,4 @@
 Welcome to the Tango wiki!
+
+* [Mapping Hints and Tips](https://github.com/ologic/Tango/wiki/Mapping-Hints-and-Tips)
+* [Getting Started with ROS on Android](https://github.com/ologic/Tango/wiki/Getting-Started-with-Tango-and-ROS)
