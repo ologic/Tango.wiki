@@ -28,7 +28,8 @@ This is a very large scan. It is very messy. It would be better to take a few sm
  When possible, freeze the device beforehand. Wrap the device is some fabric to prevent freezer burn or condensation from affecting the components. The colder temperature allows scans to be larger and more complex before overheating occurs. 
  If you press pause, or clear the map, your files may not save properly. Instead of clearing or pausing, restart the app for best results.
  Light sources both create holes and can disrupt the scans. For best results, do not point the camera lens at any light source (digital screens, overhead lamps, etc).
- The device may occasionally lose track of your location. If this does happen, save and restart the scan, otherwise any new data will be offset from the older points.  
+ The device may occasionally lose track of your location. If this does happen, save and restart the scan, otherwise any new data will be offset from the older points. If this happens often, leave the device on a flat surface for the first few seconds of a scan. 
+ When saving, leave the app open a few seconds (10-15) after pressing Save Mesh to allow the device to compile its data. 
  
 **Retrieving the meshes:**
  Use adb from your console to retrieve the files. After connecting and unlocking the device, open an adb shell and navigate to /data/data/com.motorola.atap.tangomapper/files/octomap_meshes/. This directory contains timestamped folders for each scan. Use the folder ID to do an adb pull onto your local drive. This cannot be done with Android File Transfer, as the data folder is hidden. 
