@@ -4,6 +4,9 @@ This page does not apply to the PeanutMobility eclipse branch.
 ## Install Ros Hydro on Ubuntu
 
 http://wiki.ros.org/hydro/Installation/Ubuntu
+
+## Install Supporting Tools
+
 You'll need catkin, ros (for the setup.bash variables) and a few message packages to ensure it all compiles. Ensure you include any other msg packages you are likely to use in your android applications.
 You'll need catkin, ros (for the setup.bash variables) and a few message packages to ensure it all compiles. Ensure you include any other msg packages you are likely to use in your android applications.
 
