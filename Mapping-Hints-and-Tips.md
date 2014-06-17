@@ -14,6 +14,7 @@ Tilting the device is not a problem, but putting it parallel to the floor may ca
  The key to small spaces is taking several short scans and choosing the best one. Using the highest resolution, cover the area completely - watch the map on the right to find holes. If you see that the image looks nothing like the area before you, start over. Use smooth motions: jarring the phone will influence accelerometer data. Do not let the device get really close to objects: stay at least 2 feet away from any surface.
 This is an example of a small area scan with high definition:
 ![Example of small area scan](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/smallarea%20cold.png)
+
 **Large Spaces:**
  Large spaces will require you to walk out a long path. Because this scan takes longer, you may need to use a lower resolution in order to cover the space. Remember, you can take multiple scans and combine them. It is better to get several smaller clean scans that can be merged together rather than one large scan that is full of noise and will take hours to clean. Keep moving at a constant speed in straight lines. Turn slowly and carefully. Tilt forward and back to "paint the walls" and gather consistent data about flat surfaces. Don't forget to scan the ceiling and the floor for complete models. 
 This is an example of a large high definition scan:
