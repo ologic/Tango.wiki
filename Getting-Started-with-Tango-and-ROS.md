@@ -41,6 +41,20 @@ Make sure you install SDK versions Android 2.3.3 (API 10), Android 3.2 (API 13) 
 ```
 > mkdir -p ~/rosjava
 > wstool init -j4 ~/rosjava/src https://raw.github.com/rosjava/rosjava/hydro/rosjava.rosinstall
+```
+
+Fix ROSJava Gradle Default config
+```
+> cd rosjava/src/rosjava_bootstrap/gradle_plugins/src/main/groovy/org/ros/gradle_plugins
+> vi ROSAndroid.groovy
+            dependencies {
+                classpath 'com.android.tools.build:gradle:1.12.+'
+            }
+
+
+```
+Finalize your ROS Java install:
+```
 > source /opt/ros/hydro/setup.bash
 > cd ~/rosjava
 > catkin_make
