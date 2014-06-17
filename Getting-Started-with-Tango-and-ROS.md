@@ -24,30 +24,37 @@ or when that is not possible, fall back to pip:
 ```
 > sudo pip install -U wstool
 ```
+Install Gradle 1.12
+[http://www.gradle.org/downloads](http://www.gradle.org/downloads)
 
-## INstall
+Edit your .bashrc to put gradle/bin in the $PATH
 
-> sudo apt-get install ros-hydro-catkin ros-hydro-ros ros-hydro-common-msgs
-You will also need wstool.
-
-
-> sudo apt-get install python-wstool
-or when that is not possible, fall back to pip:
-
-
-> sudo pip install -U wstool
-Sources
-
-## Install ROS
 ## Install Android Studio
 
 Follow instructions at
 
 http://wiki.ros.org/sig/Rosjava/Android%20Studio/Download
 
-Make sure you install SDK versions Android 2.3.3 (API 10), Android 3.2 (API 13) and Android 4.2.2 (API 17).
+Make sure you install SDK versions Android 2.3.3 (API 10), Android 3.2 (API 13) and API 18, and 19 (optional).
 
-## Install Rosjava
+## Install ROSjava
+```
+> mkdir -p ~/rosjava
+> wstool init -j4 ~/rosjava/src https://raw.github.com/rosjava/rosjava/hydro/rosjava.rosinstall
+> source /opt/ros/hydro/setup.bash
+> cd ~/rosjava
+> catkin_make
+```
+
+Now install the android workspace:
+```
+> mkdir -p ~/android
+> wstool init -j4 ~/android/src https://raw.github.com/rosjava/rosjava/hydro/android_core.rosinstall
+> source ~/rosjava/devel/setup.bash
+> cd ~/android
+> catkin_make
+```
+
 
 Similar to the instructions the following links but slightly customized.
 
