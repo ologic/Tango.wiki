@@ -68,13 +68,15 @@ Now install the android workspace:
 > cd ~/android
 > catkin_make
 ```
+## Launch and fix AndroidStudio
+Add androidstudio to your $PATH
+Launch AndroidStudio
+```
+> studio.sh
+```
 
+Android studio will launch for first time, and you need to edit your default project settings.
 
-Similar to the instructions the following links but slightly customized.
-
-* http://wiki.ros.org/android/Tutorials/hydro/Installation%20-%20Ros%20Development%20Environment
-* http://wiki.ros.org/sig/Rosjava/Android%20Development%20Environment/hydro
-* http://wiki.ros.org/rosjava_build_tools
 
 from debs on Ubuntu
 
