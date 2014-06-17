@@ -10,20 +10,20 @@ http://wiki.ros.org/hydro/Installation/Ubuntu
 You'll need catkin, ros (for the setup.bash variables) and a few message packages to ensure it all compiles. Ensure you include any other msg packages you are likely to use in your android applications.
 You'll need catkin, ros (for the setup.bash variables) and a few message packages to ensure it all compiles. Ensure you include any other msg packages you are likely to use in your android applications.
 
-{{{
+```
 > sudo apt-get install ros-hydro-catkin ros-hydro-ros ros-hydro-common-msgs
-}}}
+```
 
 You will also need wstool.
 
-{{{
+```
 > sudo apt-get install python-wstool
-}}}
+```
 or when that is not possible, fall back to pip:
 
-{{{
+```
 > sudo pip install -U wstool
-}}}
+```
 
 ## INstall
 
