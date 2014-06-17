@@ -9,6 +9,7 @@ This is a mesh created without tilting the device around the chair:
 This is a mesh that was created by tilting the camera to capture all angles:
 ![with tilting](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/tilting.png)
 Tilting the device is not a problem, but putting it parallel to the floor may cause the image to misalign. 
+
 **Small Spaces:**
  The key to small spaces is taking several short scans and choosing the best one. Using the highest resolution, cover the area completely - watch the map on the right to find holes. If you see that the image looks nothing like the area before you, start over. Use smooth motions: jarring the phone will influence accelerometer data. Do not let the device get really close to objects: stay at least 2 feet away from any surface.
 This is an example of a small area scan with high definition:
