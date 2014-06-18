@@ -29,7 +29,7 @@ or when that is not possible, fall back to pip:
 Install Gradle 1.12
 [http://www.gradle.org/downloads](http://www.gradle.org/downloads)
 
-Edit your .bashrc to put gradle/bin in the $PATH
+Edit your .bashrc to put gradle/bin in the $PATH, and set your $GRADLE_HOME to wherever you installed Gradle. 
 
 ## Install Android Studio
 
