@@ -1,5 +1,4 @@
-This page tells how to setup a workspace to build the PeanutMobility projects in the master branch.
-This page does not apply to the PeanutMobility eclipse branch.
+This page tells how to setup a workspace to build ROSJava for use with the Project Tango Phone or Tablet:
 
 ## Install Ros Hydro on Ubuntu
 
