@@ -33,8 +33,7 @@ Edit your .bashrc to put gradle/bin in the $PATH, and set your $GRADLE_HOME to w
 
 ## Install & Configure Android Studio
 
-Follow instructions at
-
+Follow instructions here:
 http://wiki.ros.org/sig/Rosjava/Android%20Studio/Download
 
 When you launch Android Studio for the first time, make sure you check for upgrades, and have the latest Canary release.  Version 0.5.2 will NOT work properly.  At the time of this writing it is 0.6.1 is the latest version.  Do the online update and restart.
