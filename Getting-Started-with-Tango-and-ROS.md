@@ -38,7 +38,14 @@ http://wiki.ros.org/sig/Rosjava/Android%20Studio/Download
 
 When you launch Android Studio for the first time, make sure you check for upgrades, and have the latest Canary release.  Version 0.5.2 will NOT work properly.  At the time of this writing it is 0.6.1 is the latest version.  Do the online update and restart.
 
-Make sure you install SDK versions Android 2.3.3 (API 10), Android 3.2 (API 13) and API 18, and 19 (optional).  Android Studio will attempt to put an entire copy of the Android SDK in a sub-directory of wherever you install Android Studio. If you already have been using Eclipse for Android development, and perhaps already have the Android SDK installed, you don't need to go through the huge download hassle of having two copies of the SDK.  When you launch Android Studio for the first time without a project open, you have the option of configuring Android Studio to use a pre-determined SDK location.
+Make sure you have the following SDK pieces for Android installed:
+* Android Tools - Android SDK Build-tools 19.1
+* Android Tools - Android SDK Build-tools 19.0.2
+* Android 4.3 (API 18) - SDK Platform
+* Android 3.2 (API 13) - SDK Platform
+* Android 2.3.3 (API 10) - SDK Platform 
+
+Android Studio will attempt to put an entire copy of the Android SDK in a sub-directory of wherever you install Android Studio. If you already have been using Eclipse for Android development, and perhaps already have the Android SDK installed, you don't need to go through the huge download hassle of having two copies of the SDK.  When you launch Android Studio for the first time without a project open, you have the option of configuring Android Studio to use a pre-determined SDK location.
 
 Add android-studio to your $PATH in your .bashrc
 
