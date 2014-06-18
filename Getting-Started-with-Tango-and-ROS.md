@@ -2,7 +2,10 @@ This page tells how to setup a workspace to build ROSJava for use with the Proje
 
 ## Install Ros Hydro on Ubuntu
 
+If you need to make a new installation of ROS Hydro, follow the instructions here:
 http://wiki.ros.org/hydro/Installation/Ubuntu
+
+Otherwise, make sure you have the latest release of Hydro on your system.
 
 ## Install Supporting Tools
 
