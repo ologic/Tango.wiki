@@ -84,8 +84,23 @@ It will import all the sample projects into Android Studio.  If it throws any er
 
 If everything goes correctly, it should build all the sample projects, and report a clean, complete build.
 
-
-The documentation is at:
+Some documentation is at:
 
 * ~/rjandroid/src/android_core/docs/build/html/index.html
 * ~/rjandroid/src/android_core/docs/build/html/javadoc/index.html
+
+## Building a ROSJava Android Package and Project
+```
+> source ~/rjandroid/devel/setup.bash
+> mkdir -p android/src
+> cd android/src
+> catkin_create_android_pkg android_foo android_apps android_extras rosjava_core
+> cd android_foo
+> catkin_create_android_project -t 10 -p com.github.ros_java.android_foo.dude dude
+> catkin_create_android_library_project -s 13 -p com.github.ros_java.android_foo.dudette dudette
+> cd ../..
+> catkin_make
+```
+
+Now you are ready to go!  Import your new project into Android Studio and viola!  You are ready to write some ROS nodes!
+
