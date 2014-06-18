@@ -73,45 +73,18 @@ Finalize your ROS Java install:
 > catkin_make
 ```
 
-Now install the android workspace:
+Now install the ROS Java Android workspace:
 ```
-> mkdir -p ~/android
-> wstool init -j4 ~/android/src https://raw.github.com/rosjava/rosjava/hydro/android_core.rosinstall
+> mkdir -p ~/rjandroid
+> wstool init -j4 ~/rjandroid/src https://raw.github.com/rosjava/rosjava/hydro/android_core.rosinstall
 > source ~/rosjava/devel/setup.bash
-> cd ~/android
+> cd ~/rjandroid
 > catkin_make
 ```
-## Launch and fix AndroidStudio
-Add androidstudio to your $PATH
-Launch AndroidStudio
-```
-> studio.sh
-```
-
-Android studio will launch for first time, and you need to edit your default project settings.
-
-
 from debs on Ubuntu
 
 ```bash
 sudo apt-get install ros-hydro-catkin ros-hydro-ros ros-hydro-rosjava python-wstool ros-hydro-common-msgs ros-hydro-rosjava-build-tools ros-hydro-rosjava-bootstrap
-```
-
-setup a local workspace
-
-```bash
-mkdir -p ~/android
-wstool init -j4 ~/android/src https://www.dropbox.com/s/e3g7bg60n7l3s2d/android_ologic.rosinstall
-cd ~/android
-catkin_make
-```
-
-Add the following to your .bashrc setup file
-
-```bash
-# setup ROS Hydro
-source /opt/ros/hydro/setup.bash
-source ${HOME}/android/devel/setup.bash
 ```
 
 Open a new terminal and make sure the command
