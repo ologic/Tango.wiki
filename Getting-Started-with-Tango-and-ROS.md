@@ -90,11 +90,7 @@ Now install the ROS Java Android workspace:
 > cd ~/rjandroid
 > catkin_make
 ```
-from debs on Ubuntu
 
-```bash
-sudo apt-get install ros-hydro-catkin ros-hydro-ros ros-hydro-rosjava python-wstool ros-hydro-common-msgs ros-hydro-rosjava-build-tools ros-hydro-rosjava-bootstrap
-```
 
 Open a new terminal and make sure the command
 
@@ -106,29 +102,10 @@ pwd
 Make sure it points at the version in ~/android/src and not the version at /opt/ros/hydro/share/rosjava_core
 
 
-## Build the rosjava and android_core documentation
 
-To build the rosjava_core documentation, you need Pygments 1.5+ and Sphiz 1.1.3+
 
-```bash
-sudo pip install --upgrade sphinx Pygments
-cd ~/android/src/rosjava_core
-./gradlew docs
-```
 
-The documentation is at 
+The documentation is at:
 
-* ~/android/src/rosjava_core/docs/build/html/index.html
-* ~/android/src/rosjava_core/docs/build/html/javadoc/index.html
-
-Similarly you can create the android_core documentation via:
-
-```bash
-cd ~/android/src/android_core
-./gradlew docs
-```
-
-The documentation is at 
-
-* ~/android/src/android_core/docs/build/html/index.html
-* ~/android/src/android_core/docs/build/html/javadoc/index.html
+* ~/rjandroid/src/android_core/docs/build/html/index.html
+* ~/rjandroid/src/android_core/docs/build/html/javadoc/index.html
