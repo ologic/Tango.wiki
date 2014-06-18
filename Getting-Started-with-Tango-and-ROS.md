@@ -26,10 +26,6 @@ or when that is not possible, fall back to pip:
 ```
 > sudo pip install -U wstool
 ```
-Install Gradle 1.12
-[http://www.gradle.org/downloads](http://www.gradle.org/downloads)
-
-Edit your .bashrc to put gradle/bin in the $PATH, and set your $GRADLE_HOME to wherever you installed Gradle. 
 
 ## Install & Configure Android Studio
 
@@ -59,24 +55,10 @@ Change via the menu items when it starts:
 Configure->Project Defaults->Project Structure
 Change your Android SDK Location and the JDK location to point to the SDK, and also your jvm location.  I like to use Java 1.6.0_45 (Java HotSpot(TM) 64-Bit Server VM located in /usr/lib/jvm/default-java
 
-## Install ROSjava
+## Install ROSJava and setup ROSJava Android
 ```
 > mkdir -p ~/rosjava
 > wstool init -j4 ~/rosjava/src https://raw.github.com/rosjava/rosjava/hydro/rosjava.rosinstall
-```
-
-Fix ROSJava Gradle Default config
-```
-> cd rosjava/src/rosjava_bootstrap/gradle_plugins/src/main/groovy/org/ros/gradle_plugins
-> vi ROSAndroid.groovy
-            dependencies {
-                classpath 'com.android.tools.build:gradle:1.12.+'
-            }
-
-
-```
-Finalize your ROS Java install:
-```
 > source /opt/ros/hydro/setup.bash
 > cd ~/rosjava
 > catkin_make
@@ -91,18 +73,16 @@ Now install the ROS Java Android workspace:
 > catkin_make
 ```
 
-
-Open a new terminal and make sure the command
-
-```bash
-roscd rosjava_core
-pwd
+Test out your new workspace by loading a sample project into Android Studio:
+```
+> studio.sh
 ```
 
-Make sure it points at the version in ~/android/src and not the version at /opt/ros/hydro/share/rosjava_core
+Import project ~/rjandroid/src/android_core
 
+It will import all the sample projects into Android Studio.  If it throws any errors about SDK's missing, then you forgot to bring in all the SDK's from earlier in this documentation.  Go back into the SDK manager and load the missing ones.
 
-
+If everything goes correctly, it should build all the sample projects, and report a clean, complete build.
 
 
 The documentation is at:
