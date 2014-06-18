@@ -42,7 +42,7 @@ Make sure you install SDK versions Android 2.3.3 (API 10), Android 3.2 (API 13) 
 
 Add android-studio to your $PATH in your .bashrc
 
-Make SURE your $ANDROID_HOME=<the location of your SDK> in your .bashrc
+Make SURE your $ANDROID_HOME = the location of your SDK in your .bashrc
 
 Launch AndroidStudio
 ```
