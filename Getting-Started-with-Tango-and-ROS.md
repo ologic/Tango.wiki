@@ -31,7 +31,7 @@ Install Gradle 1.12
 
 Edit your .bashrc to put gradle/bin in the $PATH, and set your $GRADLE_HOME to wherever you installed Gradle. 
 
-## Install Android Studio
+## Install & Configure Android Studio
 
 Follow instructions at
 
