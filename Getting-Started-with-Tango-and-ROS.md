@@ -37,11 +37,13 @@ Follow instructions at
 
 http://wiki.ros.org/sig/Rosjava/Android%20Studio/Download
 
-When you launch Android Studio for the first time, make sure you check for upgrades, and have the latest Canary release.  Version 0.5.2 will NOT work properly.  At the time of this writing it is 0.6.  Do the online update and restart.
+When you launch Android Studio for the first time, make sure you check for upgrades, and have the latest Canary release.  Version 0.5.2 will NOT work properly.  At the time of this writing it is 0.6.1 is the latest version.  Do the online update and restart.
 
-Make sure you install SDK versions Android 2.3.3 (API 10), Android 3.2 (API 13) and API 18, and 19 (optional).  Android Studio will attempt to put an entire copy of the Android SDK in a sub-directory of wherever you install Android Studio. If you already have been using Eclipse for Android development, and perhaps already have the Android SDK installed, you don't need to go through the huge download hassle of having two copies of the SDK.  When you launch Android Studio for the first time without a project open, you have the option of clicking on project settings.
+Make sure you install SDK versions Android 2.3.3 (API 10), Android 3.2 (API 13) and API 18, and 19 (optional).  Android Studio will attempt to put an entire copy of the Android SDK in a sub-directory of wherever you install Android Studio. If you already have been using Eclipse for Android development, and perhaps already have the Android SDK installed, you don't need to go through the huge download hassle of having two copies of the SDK.  When you launch Android Studio for the first time without a project open, you have the option of configuring Android Studio to use a pre-determined SDK location.
 
-
+Change via the menu items when it starts:
+Configure->Project Defaults->Project Structure
+Change your Android SDK Location and the JDK location to point to the SDK, and also your jvm location.  I like to use Java 1.6.0_45 (Java HotSpot(TM) 64-Bit Server VM located in /usr/lib/jvm/default-java
 
 ## Install ROSjava
 ```
