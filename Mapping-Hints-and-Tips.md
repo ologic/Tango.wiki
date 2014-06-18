@@ -24,6 +24,13 @@ This is the same area scanned in low definition:
 This is a very large scan. It is very messy. It would be better to take a few smaller scans than attempt to fix this: 
 ![Example of a large messy scan](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/largemessyscan.png)
 
+**Scanning Objects:**
+ The device can also be used to scan objects with mixed results. Large, simple objects (like a couch) give the best results. Avoid shiny or small objects at all costs. Use the highest resolution possible, get every angle you can, and keep the scan short. 
+This is a scan of an office chair. It came out quite clean!
+![Image of office chair](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/chair.png)
+On the other hand, a small reflective mug does not even appear in the image on the right.
+![Screenshot: small mug scan](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/Screenshot_2014-06-17-16-54-20.png)
+
 **Important Gotchas:**
  When possible, freeze the device beforehand. Wrap the device is some fabric to prevent freezer burn or condensation from affecting the components. The colder temperature allows scans to be larger and more complex before overheating occurs. 
  If you press pause, or clear the map, your files may not save properly. Instead of clearing or pausing, restart the app for best results.
