@@ -35,7 +35,7 @@ On the other hand, a small reflective mug does not even appear in the image on t
 ![Screenshot: small mug scan](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/Screenshot_2014-06-17-16-54-20.png)
 
 **Important Gotchas:**
- When possible, freeze the device beforehand. Wrap the device is some fabric to prevent freezer burn or condensation from affecting the components. The colder temperature allows scans to be larger and more complex before overheating occurs. 
+ When possible, freeze the device beforehand. Wrap the device in some fabric to prevent freezer burn and condensation from affecting the components. The colder temperature allows scans to be larger and more complex before overheating occurs. 
  If you press pause, or clear the map, your files may not save properly. Instead of clearing or pausing, restart the app for best results.
  Light sources both create holes and can disrupt the scans. For best results, do not point the camera lens at any light source (digital screens, overhead lamps, etc).
  The device may occasionally lose track of your location. If this does happen, save and restart the scan, otherwise any new data will be offset from the older points. If this happens often, leave the device on a flat surface for the first few seconds of a scan. 
