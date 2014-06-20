@@ -17,7 +17,9 @@ This is an example of a small area scan with high definition:
 ![Example of small area scan](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/smallarea%20cold.png)
 
 **Large Spaces:**
- Large spaces will require you to walk out a long path. Because this scan takes longer, you may need to use a lower resolution in order to cover the space. Remember, you can take multiple scans and combine them. It is better to get several smaller clean scans that can be merged together rather than one large scan that is full of noise and will take hours to clean. Keep moving at a constant speed in straight lines. Turn slowly and carefully. Tilt forward and back to "paint the walls" and gather consistent data about flat surfaces. Don't forget to scan the ceiling and the floor for complete models. 
+ Large spaces will require you to walk out a long path. Because this scan takes longer, you may need to use a lower resolution in order to cover the space. Remember, you can take multiple scans and combine them. It is better to get several smaller clean scans that can be merged together rather than one large scan that is full of noise and will take hours to clean. If you are scanning an area with a lot of right angles, use the first 2-3 seconds of the scan to hold the device against a perfectly parallel object (See the photo below) for flatter walls and cleaner surfaces.Keep moving at a constant speed in straight lines. Turn slowly and carefully. Tilt forward and back to "paint the walls" and gather consistent data about flat surfaces. Don't forget to scan the ceiling and the floor for complete models. 
+For clean edges, hold the device parallel to a surface as you start up the scanning. 
+![Holding the device parallel to the walls](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/IMG_20140620_144543028.jpg)
 This is an example of a large high definition scan:
 ![Example of a complete larger scan](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/kitchenhigh.png)
 This is the same area scanned in low definition:
@@ -37,8 +39,14 @@ On the other hand, a small reflective mug does not even appear in the image on t
  If you press pause, or clear the map, your files may not save properly. Instead of clearing or pausing, restart the app for best results.
  Light sources both create holes and can disrupt the scans. For best results, do not point the camera lens at any light source (digital screens, overhead lamps, etc).
  The device may occasionally lose track of your location. If this does happen, save and restart the scan, otherwise any new data will be offset from the older points. If this happens often, leave the device on a flat surface for the first few seconds of a scan. 
- When saving, leave the app open a few seconds (10-15) after pressing Save Mesh to allow the device to compile its data. 
- 
+ When saving, leave the app open a few seconds (3-4) after pressing Save Mesh to allow the device to compile its data. 
+ If you find that the maps continually come out with "wavy walls" (see image below), hold the device against a surface parallel to a wall according to the information for large spaces. When scanning however, hold the device tilted at an angle.
+
+This is what "wavy walls" look like:
+![Example of wavy walls](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/wavy%20walls.png)
+This is what clean edges look like when the device is started held to a perfectly parallel object:
+![Clean edges (small area)](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/clean%20edges.png)
+
 **Retrieving the meshes:**
  Use adb from your console to retrieve the files. After connecting and unlocking the device, open an adb shell and navigate to /data/data/com.motorola.atap.tangomapper/files/octomap_meshes/. This directory contains timestamped folders for each scan. Use the folder ID to do an adb pull onto your local drive. This cannot be done with Android File Transfer, as the data folder is hidden. 
 
