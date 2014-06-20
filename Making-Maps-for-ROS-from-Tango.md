@@ -15,8 +15,12 @@ Press "Execute Cut" and then "Cut" in the lower right. Ignore the red warning si
 
 Make sure that the image you see on the left is the right piece. Zoom out so that you can see your entire map with about an inch of white space on all sides then go into Edit -> Save Screenshot and save it to your disk. Next use your favorite image editor (On Mac, Preview is enough) to bring Contrast up to 100%. In Preview, this is under Tools -> Adjust Color and dragging the contrast slider all the way to the right. In GIMP, this is under Tools -> Color Tools -> Brightness/Contrast. Almost all image editors have a contrast adjustment. Lastly, you can use a white paintbrush tool or elegant cropping to remove any leftover symbols (such as the red warning symbol) or floating pieces. 
 
-Here are some examples of complete maps:
+Here are some examples of complete maps using this approach:
 ![Kitchen Map](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/officemap1.png)
 ![Hall Map Smooth](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/officemap2.png)
 ![Hall Map Rough](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/officemap3.png)
 ![Hall Map Simple](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/officemap4.png)
+
+Alternatively, for a more precise method you can use netfabb's slicing tool to select the correct layers. Import the original mesh and use the rotate tool to rotate the part around the X axis 90. Then, go into Extras -> Slice Selected Parts and pick a small layer size (0.01mm or so). Use the slider on the left of the Information menu (lower right) to find the bottom layer. Read the number labeled "Current Z Height" and write it down somewhere. Next, use the slider to find the top layer and record the new number. To return to the mesh, click on the filename in the Parts area of the context menu. In the "Cuts" area, type the first number you found into the box to the right of the "Z" slider and then press "Execute Cut" followed by "Cut." Repeat the process with the second number. This method is more precise because it is easier to see the outline of the slice. Complete the map the same way. The slicing images cannot be used directly because they do not contain the data from the layers above and below. 
+Also notice that there is a grid which will interfere with ROS' system. 
+![Slicing area: one layer only](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/slicingarea.png)
