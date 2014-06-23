@@ -22,3 +22,5 @@ If you would like to include the texture you created earlier, simply import the 
 ![Merged cubes](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/nospace.png)
 ![smooth model](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/smooth.png)
 2 different types of textures:
+![Black and White texture](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/blackandwhite.png)
+![Reflective color texturing](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/shinycolor.png)
