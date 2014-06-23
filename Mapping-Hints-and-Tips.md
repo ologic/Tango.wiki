@@ -1,6 +1,7 @@
 **To Begin:**
  To make the most accurate maps, use Project Tango's "Tango Mapper" in "Dense Mapping" mode. Pick an appropriate resolution (see the sections below), find a well-lit area, and press "Superframes Small-Peanut." Keep your scan time to the absolute minimum, and hold the device in landscape angled about 30 degrees from parallel to your body and try not to change the angle very much. 
 If at any time the scan does not seem to be working, you want to change a setting, or you want to restart the scan, exit the app and close it by removing it from the Recent Apps menu. Do not press the back button, or attempt to go back into the app once you have hidden it. 
+
 This is what happens if you hold the device too close to a surface. Notice the path length, though the device had not moved.
 ![What happens if you get too close to a surface](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/Screenshot_2014-06-16-15-38-15.png)
 This is the interface for Dense Mapping. These are ideal settings.
