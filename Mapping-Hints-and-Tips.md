@@ -1,6 +1,15 @@
 **Before You Start:**
 This tutorial assumes you have a basic understanding of what Project Tango can do, familiarity with the Android OS and ADB, and have installed MeshLab and played with its tools. Information on ADB, how it works, and what you can do with it can be found [here.](http://developer.android.com/tools/help/adb.html) MeshLab can be installed on a Windows machine or a Mac from [here ](http://meshlab.sourceforge.net/) and the documentation for it can be found [here](http://meshlab.sourceforge.net/). Helpful tutorials can be found [here](http://www.instructables.com/id/Using-Meshlab-to-Clean-and-Assemble-Laser-Scan-Dat/) and [here](http://gmv.cast.uark.edu/scanning/point-clouds-to-mesh-in-meshlab/) for more complex options. 
 
+**tl;dr version: Retrieving the meshes:**
+ We will use adb from your console to retrieve the files. 
+After connecting and unlocking the device, open your console. This could be Terminal on a Mac or Linux machine or CMD on a Windows machine. 
+If you do not already have ADB installed, click [here for Windows](http://www.howtogeek.com/125769/how-to-install-and-use-abd-the-android-debug-bridge-utility/), [here](http://esausilva.com/2010/10/02/how-to-set-up-adb-android-debug-bridge-in-mac-osx/) for Mac, or here for Linux TBD *******
+
+
+
+
+open an adb shell and navigate to /data/data/com.motorola.atap.tangomapper/files/octomap_meshes/. This directory contains timestamped folders for each scan. Use the folder ID to do an adb pull onto your local drive. This cannot be done with Android File Transfer, as the data folder is hidden. 
 
 **To Begin:**
  To make the most accurate maps, use Project Tango's "Tango Mapper" in "Dense Mapping" mode. Pick an appropriate resolution (see the sections below), find a well-lit area, and press "Superframes Small-Peanut." Keep your scan time to the absolute minimum, and hold the device in landscape angled about 30 degrees from parallel to your body and try not to change the angle very much. 
@@ -51,9 +60,6 @@ This is what "wavy walls" look like:
 ![Example of wavy walls](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/wavy%20walls.png)
 This is what clean edges look like when the device is started held to a perfectly parallel object:
 ![Clean edges (small area)](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/clean%20edges.png)
-
-**Retrieving the meshes:**
- Use adb from your console to retrieve the files. After connecting and unlocking the device, open an adb shell and navigate to /data/data/com.motorola.atap.tangomapper/files/octomap_meshes/. This directory contains timestamped folders for each scan. Use the folder ID to do an adb pull onto your local drive. This cannot be done with Android File Transfer, as the data folder is hidden. 
 
 **Cleaning up meshes:**
  The most success can be found in using [MeshLab](http://meshlab.sourceforge.net/) - a free cross-platform 3D editing software. Be warned: there is no undo function.
