@@ -8,7 +8,7 @@ Use [this cool tool](http://drububu.com/miscellaneous/voxelizer/index.html) to m
 **Creating the game:**
 Follow the instructions from [this tutorial](http://unity3d.com/learn/tutorials/projects/roll-a-ball) to create a simple Unity game of a ball rolling in a plane. 
 
-**Creating a "texture":**
+**Creating a texture:**
 To prevent your mesh from looking like a big white blob, we can use textures to give the scans personality. For a simple black and white depth look, use this path. Otherwise, you will need to import the mesh into a more comprehensive program, such as Maya, to create a UV map by hand.
 Coloring the vertices in MeshLab is relatively simple. Go to Filters -> Color Creation and Processing -> Per Vertex Color Function and check Preview. For the x,y, and z functions play around with entering equations in the form of A*y +B where A and B are integers. These numbers depend on the size and shape of your mesh, which vary greatly. If you use the "Minecraftifying" trick below, replace "y" with "z" in the functions, as the axis have changed. If all of the functions x,y, and z are the same, the mesh will be black and white. Leave the alpha box at 255 unless you want a semi-transparent mesh. 
 Once your mesh looks the way you want it to, press "Apply." Go into Filters -> Texture -> Parametrization: Trivial Per-Triangle and change the texture dimension to 2048. Press "Apply." Though outwardly nothing will have changed, the coordinates for the texture have been generated. Next, Filters -> Texture -> Transfer Vertex Attributes﻿ to Texture (between 2 meshes) with the height and width set to 2048 will save the texture file to the directory that you saved the mesh in. Finally, re-export the mesh as an OBJ file for Unity. 
