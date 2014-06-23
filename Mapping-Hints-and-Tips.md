@@ -1,3 +1,7 @@
+**Before You Start:**
+This tutorial assumes you have a basic understanding of what Project Tango can do, familiarity with the Android OS and ADB, and have installed MeshLab and played with its tools. Information on ADB, how it works, and what you can do with it can be found [here.](http://developer.android.com/tools/help/adb.html) MeshLab can be installed on a Windows machine or a Mac from [here ](http://meshlab.sourceforge.net/) and the documentation for it can be found [here](http://meshlab.sourceforge.net/). Helpful tutorials can be found [here](http://www.instructables.com/id/Using-Meshlab-to-Clean-and-Assemble-Laser-Scan-Dat/) and [here](http://gmv.cast.uark.edu/scanning/point-clouds-to-mesh-in-meshlab/) for more complex options. 
+
+
 **To Begin:**
  To make the most accurate maps, use Project Tango's "Tango Mapper" in "Dense Mapping" mode. Pick an appropriate resolution (see the sections below), find a well-lit area, and press "Superframes Small-Peanut." Keep your scan time to the absolute minimum, and hold the device in landscape angled about 30 degrees from parallel to your body and try not to change the angle very much. 
 If at any time the scan does not seem to be working, you want to change a setting, or you want to restart the scan, exit the app and close it by removing it from the Recent Apps menu. Do not press the back button, or attempt to go back into the app once you have hidden it. 
