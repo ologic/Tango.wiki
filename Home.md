@@ -1,6 +1,8 @@
-Welcome to the Tango wiki!
+Everything related to the ROSTango app:
 
-* [Mapping Hints and Tips](https://github.com/ologic/Tango/wiki/Mapping-Hints-and-Tips)
 * [Getting Started with ROS on Android](https://github.com/ologic/Tango/wiki/Getting-Started-with-Tango-and-ROS)
+
+How to have some mapping fun!
+* [Mapping Hints and Tips](https://github.com/ologic/Tango/wiki/Mapping-Hints-and-Tips)
 * [Using Meshes in Unity (Minecraft Version)](https://github.com/ologic/Tango/wiki/Using-Meshes-in-Unity-(Minecraft-Version))
 * [Making Maps for ROS from Tango](https://github.com/ologic/Tango/wiki/Making-Maps-for-ROS-from-Tango)
