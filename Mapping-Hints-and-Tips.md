@@ -5,23 +5,39 @@ This tutorial assumes you have a basic understanding of what Project Tango can d
  We will use adb from your console to retrieve the files. 
 After connecting and unlocking the device, open your console. This could be Terminal on a Mac or Linux machine or CMD on a Windows machine. 
 _If you do not already have ADB installed, click [here for Windows](http://www.howtogeek.com/125769/how-to-install-and-use-abd-the-android-debug-bridge-utility/), [here](http://esausilva.com/2010/10/02/how-to-set-up-adb-android-debug-bridge-in-mac-osx/) for Mac, or [here](http://androidonlinux.wordpress.com/2013/05/12/setting-up-adb-on-linux/) for Linux._
+
 type:
+
 ```> adb devices ```
+
 Make sure you see a device on this list. If not, unplug and replug the device into your computer. Then
+
 ```> adb shell ``` opens up a new shell with root access.
+
 Type:
-```> cd data/data/com.motorola.atap.tangomapper/files/octomap_meshes ```
-and then ```> ls``` or ```> dir``` on a PC.
+
+```> cd data/data/com.motorola.atap.tangomapper/files/octomap_meshes ``` and then 
+
+```> ls``` or ```> dir``` on a PC.
+
 If your scans were successful, you should get a list of timestamped folders. Write down the names of the folders you want to download. For example, if you took 3 scans, write down the names of the last 3 folders.
 Type: 
-```> exit ```
 
+```> exit ``` and hit return to exit the console and go back to your local drive.
 
+Now you will need to pick a location for your files to go. For the desktop, "/Users/clarakelley/Desktop" on Mac, "C:\Users\(username)\Desktop" on Windows Vista and up, and /home/(username)/Desktop/ for most Linux systems. This path can vary, so be sure to check by typing 
 
+```> cd (path chosen)``` and then
 
-open an adb shell and navigate to /data/data/com.motorola.atap.tangomapper/files/octomap_meshes/. This directory contains timestamped folders for each scan. Use the folder ID to do an adb pull onto your local drive. This cannot be done with Android File Transfer, as the data folder is hidden. 
+```> ls ``` to make sure it is what you expect.
 
-**To Begin:**
+To download the files to your drive we will use adb pull. _This cannot be done with Android File Transfer, as the data folder is hidden._ adb pull requires a "from" directory and a "to" directory.  type:
+
+```> adb pull cd data/data/com.motorola.atap.tangomapper/files/octomap_meshes/(the name of the first folder) (the path you chose)```
+
+If you receive an error, double check that all of the paths are correct. Otherwise, run this line again with another folder name _saving the files to a new folder_. If you use the same destination folder the meshes will overwrite each other and you will have to download the first ones again. Repeat this process until you have saved all of the scans locally. 
+
+**To Begin Scanning:**
  To make the most accurate maps, use Project Tango's "Tango Mapper" in "Dense Mapping" mode. Pick an appropriate resolution (see the sections below), find a well-lit area, and press "Superframes Small-Peanut." Keep your scan time to the absolute minimum, and hold the device in landscape angled about 30 degrees from parallel to your body and try not to change the angle very much. 
 If at any time the scan does not seem to be working, you want to change a setting, or you want to restart the scan, exit the app and close it by removing it from the Recent Apps menu. Do not press the back button, or attempt to go back into the app once you have hidden it. 
 
