@@ -4,7 +4,17 @@ This tutorial assumes you have a basic understanding of what Project Tango can d
 **tl;dr version: Retrieving the meshes:**
  We will use adb from your console to retrieve the files. 
 After connecting and unlocking the device, open your console. This could be Terminal on a Mac or Linux machine or CMD on a Windows machine. 
-If you do not already have ADB installed, click [here for Windows](http://www.howtogeek.com/125769/how-to-install-and-use-abd-the-android-debug-bridge-utility/), [here](http://esausilva.com/2010/10/02/how-to-set-up-adb-android-debug-bridge-in-mac-osx/) for Mac, or here for Linux TBD *******
+_If you do not already have ADB installed, click [here for Windows](http://www.howtogeek.com/125769/how-to-install-and-use-abd-the-android-debug-bridge-utility/), [here](http://esausilva.com/2010/10/02/how-to-set-up-adb-android-debug-bridge-in-mac-osx/) for Mac, or [here](http://androidonlinux.wordpress.com/2013/05/12/setting-up-adb-on-linux/) for Linux._
+type:
+```> adb devices ```
+Make sure you see a device on this list. If not, unplug and replug the device into your computer. Then
+```> adb shell ``` opens up a new shell with root access.
+Type:
+```> cd data/data/com.motorola.atap.tangomapper/files/octomap_meshes ```
+and then ```> ls``` or ```> dir``` on a PC.
+If your scans were successful, you should get a list of timestamped folders. Write down the names of the folders you want to download. For example, if you took 3 scans, write down the names of the last 3 folders.
+Type: 
+```> exit ```
 
 
 
