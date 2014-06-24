@@ -4,7 +4,7 @@ This tutorial assumes you have a basic understanding of what Project Tango can d
 **tl;dr version: Retrieving the meshes:**
  We will use adb from your console to retrieve the files. 
 After connecting and unlocking the device, open your console. This could be Terminal on a Mac or Linux machine or CMD on a Windows machine. 
-_If you do not already have ADB installed, click [here for Windows](http://www.howtogeek.com/125769/how-to-install-and-use-abd-the-android-debug-bridge-utility/), [here](http://esausilva.com/2010/10/02/how-to-set-up-adb-android-debug-bridge-in-mac-osx/) for Mac, or [here](http://androidonlinux.wordpress.com/2013/05/12/setting-up-adb-on-linux/) for Linux._
+_If you do not already have ADB installed, click [here](http://www.howtogeek.com/125769/how-to-install-and-use-abd-the-android-debug-bridge-utility/) for Windows, [here](http://esausilva.com/2010/10/02/how-to-set-up-adb-android-debug-bridge-in-mac-osx/) for Mac, or [here](http://androidonlinux.wordpress.com/2013/05/12/setting-up-adb-on-linux/) for Linux._
 type:
 
 ```> adb devices ```
