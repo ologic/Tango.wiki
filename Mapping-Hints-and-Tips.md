@@ -1,5 +1,5 @@
 **Before You Start:**
-This tutorial assumes you have a basic understanding of what Project Tango can do, familiarity with the Android OS and ADB, and have installed MeshLab and played with its tools. Information on ADB, how it works, and what you can do with it can be found [here.](http://developer.android.com/tools/help/adb.html) MeshLab can be installed on a Windows machine or a Mac from [here ](http://meshlab.sourceforge.net/) and the documentation for it can be found [here](http://meshlab.sourceforge.net/). Helpful tutorials can be found [here](http://www.instructables.com/id/Using-Meshlab-to-Clean-and-Assemble-Laser-Scan-Dat/) and [here](http://gmv.cast.uark.edu/scanning/point-clouds-to-mesh-in-meshlab/) for more complex options. 
+This tutorial assumes you have a basic understanding of what Project Tango can do, familiarity with the Android OS and ADB, and have installed MeshLab and played with its tools. Information on ADB, how it works, and what you can do with it can be found [here.](http://developer.android.com/tools/help/adb.html) MeshLab can be installed on a Windows machine or a Mac from [here](http://meshlab.sourceforge.net/) and the documentation for it can be found [here](http://meshlab.sourceforge.net/). Helpful tutorials can be found [here](http://www.instructables.com/id/Using-Meshlab-to-Clean-and-Assemble-Laser-Scan-Dat/) and [here](http://gmv.cast.uark.edu/scanning/point-clouds-to-mesh-in-meshlab/) for more complex options. 
 
 **tl;dr version: Retrieving the meshes:**
  We will use adb from your console to retrieve the files. 
@@ -87,7 +87,11 @@ This is what clean edges look like when the device is started held to a perfectl
 ![Clean edges (small area)](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/clean%20edges.png)
 
 **Cleaning up meshes:**
- The most success can be found in using [MeshLab](http://meshlab.sourceforge.net/) - a free cross-platform 3D editing software. Be warned: there is no undo function.
-Before you do anything, right-click on a mesh and select Flatten Visible Layers and save and export this file.
-For a first pass, use Filters->Cleaning and Repairing->Remove Isolated Pieces (wrt Diameter) to remove floating objects. However, this only removes the faces. To apply the changes, select all faces from the file menu, then use Filters->Selection->Select Vertices from Faces, then Filters->Selection->Invert Selection and finally Filters->Selection->Delete Selected Vertices.
- To combine scans into a larger area import both of the combined files, usually with the layer name "Merged Mesh," into the same project. Use File->Align to put the pieces together. Select one mesh and press "Glue Here Mesh." Select the second file, and press "Point Based Gluing." Follow the given instructions, picking four (or more) points that are contained by both models. Press "OK" and then "Process."
+ The most success can be found in using [MeshLab](http://meshlab.sourceforge.net/) - a free cross-platform 3D editing software. Be warned: there is no undo function, so make sure to save often.
+Select all of the meshes from a scan and open them. MeshLab should open automatically. If it does not, open it from your Applications folder or the start menu and use the File -> Import Mesh menu to locate the files. 
+Before you do anything else, right-click (left click on a Windows machine) on a mesh in the Layer Dialog (if its hidden, go to View -> Show Layer Dialog) and select Flatten Visible Layers. Finally, save and export this file by using File -> Export Mesh, naming it, and pressing Save. 
+For a first pass, use Filters -> Cleaning and Repairing -> Remove Isolated Pieces (wrt Diameter) to remove floating objects. However, this only removes the faces. To apply the changes, select all the faces using Edit -> Select Faces in a Rectagular Region and dragging a box over the mesh. Next, use Filters->Selection->Select Vertices from Faces, then Filters->Selection->Invert Selection and finally Filters->Selection->Delete Selected Vertices.
+
+ To combine scans into a larger area import both of the combined files, usually with the layer name "Merged Mesh," into the same project. Use File->Align to put the pieces together. Select one mesh and press "Glue Here Mesh." Select the second file, and press "Point Based Gluing." Follow the given instructions, picking four (or more) points by double clicking that are contained by both models. Press "OK" and then "Process."
+
+For more information on modifying these meshes, continue onto the next tutorial here.
