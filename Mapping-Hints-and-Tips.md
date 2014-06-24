@@ -94,4 +94,4 @@ For a first pass, use Filters -> Cleaning and Repairing -> Remove Isolated Piece
 
  To combine scans into a larger area import both of the combined files, usually with the layer name "Merged Mesh," into the same project. Use File->Align to put the pieces together. Select one mesh and press "Glue Here Mesh." Select the second file, and press "Point Based Gluing." Follow the given instructions, picking four (or more) points by double clicking that are contained by both models. Press "OK" and then "Process."
 
-For more information on modifying these meshes, continue onto the next tutorial here.
+For more information on modifying these meshes, continue onto the next tutorial [here](https://github.com/ologic/Tango/wiki/Using-Meshes-in-Unity-(Minecraft-Version)) about modifying meshes for Unity and making them smooth or another tutorial [here](https://github.com/ologic/Tango/wiki/Making-Maps-for-ROS-from-Tango) about using the meshes to create maps for ROS. 
