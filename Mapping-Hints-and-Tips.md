@@ -1,7 +1,7 @@
 **Before You Start:**
 This tutorial assumes you have a basic understanding of what Project Tango can do, familiarity with the Android OS and ADB, and have installed MeshLab and played with its tools. Information on ADB, how it works, and what you can do with it can be found [here.](http://developer.android.com/tools/help/adb.html) MeshLab can be installed on a Windows machine or a Mac from [here](http://meshlab.sourceforge.net/) and the documentation for it can be found [here](http://meshlab.sourceforge.net/). Helpful tutorials can be found [here](http://www.instructables.com/id/Using-Meshlab-to-Clean-and-Assemble-Laser-Scan-Dat/) and [here](http://gmv.cast.uark.edu/scanning/point-clouds-to-mesh-in-meshlab/) for more complex options. 
 
-**tl;dr version: Retrieving the meshes:**
+**tl;dr version- Retrieving the meshes:**
  We will use adb from your console to retrieve the files. 
 After connecting and unlocking the device, open your console. This could be Terminal on a Mac or Linux machine or CMD on a Windows machine. 
 _If you do not already have ADB installed, click [here](http://www.howtogeek.com/125769/how-to-install-and-use-abd-the-android-debug-bridge-utility/) for Windows, [here](http://esausilva.com/2010/10/02/how-to-set-up-adb-android-debug-bridge-in-mac-osx/) for Mac, or [here](http://androidonlinux.wordpress.com/2013/05/12/setting-up-adb-on-linux/) for Linux._
@@ -77,7 +77,11 @@ On the other hand, a small reflective mug does not even appear in the image on t
  When possible, freeze the device beforehand. Wrap the device in some fabric to prevent freezer burn and condensation from affecting the components. The colder temperature allows scans to be larger and more complex before overheating occurs. 
  If you press pause, or clear the map, your files may not save properly. Instead of clearing or pausing, restart the app for best results.
  Light sources both create holes and can disrupt the scans. For best results, do not point the camera lens at any light source (digital screens, overhead lamps, etc).
- The device may occasionally lose track of your location. If this does happen, save and restart the scan, otherwise any new data will be offset from the older points. If this happens often, leave the device on a flat surface for the first few seconds of a scan. 
+ The device may occasionally lose track of your location. This is called _drift_.If this does happen, save and restart the scan, otherwise any new data will be offset from the older points. If this happens often, leave the device on a flat surface for the first few seconds of a scan. 
+
+This is a perfect example of drift. Notice that the walls do not line up at the starting location of the scan. 
+![Drift image](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/drift.png)
+
  When saving, leave the app open a few seconds (3-4) after pressing Save Mesh to allow the device to compile its data. 
  If you find that the maps continually come out with "wavy walls" (see image below), hold the device against a surface parallel to a wall according to the information for large spaces. When scanning however, hold the device tilted at an angle.
 
