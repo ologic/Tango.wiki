@@ -24,3 +24,6 @@ If you would like to include the texture you created earlier, simply import the 
 2 different types of textures:
 ![Black and White texture](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/blackandwhite.png)
 ![Reflective color texturing](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/shinycolor.png)
+[![screenshot](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/videoscreenshot.png)](https://www.youtube.com/watch?v=XDqRHEbdV6Y)
+
+
