@@ -17,6 +17,96 @@ Once your mesh looks the way you want it to, press "Apply." Go into Filters -> T
 In Unity's Asset menu, click "Import New Asset" and navigate to your OBJ file, either the Minecraft version or the smoothed one. Click on the file in the Projects window and in the Inspector uncheck "Import Materials." Drag the file from the Projects window into the Hierarchy window. Click the triangle next to the mesh name in the Hierarchy window and open "default." In the Inspector window, click "Add Component" and navigate to Physics -> Mesh Collider. If you look in the Scene window, you will see that the mesh is the wrong size - and in the wrong place - for the game. Use the scale tool and the translate tool to align the floor of your mesh with the plane in the game. Click on "Ground" in the Hierarchy window and uncheck the box by its name. Your game is all ready to go!
 If you would like to include the texture you created earlier, simply import the .png file as an asset and drag it to the mesh's shader. If you do not see the shader, make sure you are selecting the mesh itself and not its parent gameObject.
 
+
+**Over the Shoulder Camera for Unity:**
+The camera in the video below is modified from the stationary one provided in the tutorial. Replace the Main Camera script with this:
+```
+using UnityEngine;
+using System.Collections;
+
+public class CameraMovement : MonoBehaviour {
+	public GameObject player;
+
+	private Vector3 offset;
+	public float rotationSpeed;
+
+	void Start () {
+		offset = transform.position;
+	}
+	
+	void LateUpdate () {
+
+		Vector3 vvector = new Vector3(player.rigidbody.velocity.normalized.x, 0.0f, player.rigidbody.velocity.normalized.z); 
+
+		if (player.rigidbody.velocity != Vector3.zero) {
+
+			//BEHIND
+			transform.position = Vector3.Slerp (transform.position, (player.transform.position - (vvector * 2.0f)), Time.deltaTime * rotationSpeed);
+			transform.rotation = Quaternion.Slerp (transform.rotation, Quaternion.LookRotation (player.transform.position - transform.position), rotationSpeed * Time.deltaTime);
+
+			/* IN FRONT
+			transform.position = Vector3.Slerp (transform.position, (player.transform.position + (vvector * 2.0f)), Time.deltaTime * rotationSpeed);
+			Vector3 newLookV = player.transform.position - transform.position;
+			newLookV = new Vector3(-newLookV.x, newLookV.y, -newLookV.z);
+			transform.rotation = Quaternion.Slerp (transform.rotation, Quaternion.LookRotation (newLookV), rotationSpeed * Time.deltaTime);
+			*/
+		
+		} else {
+
+
+
+		}
+	
+
+	}
+
+}
+```
+
+And replace the player movement script with this so that the axis of movement are independent:
+
+```
+using UnityEngine;
+using System.Collections;
+
+public class PlayerController : MonoBehaviour {
+
+	public float speed;
+	private float jump = 0.0f;
+	public Camera gameCamera;
+	// This is called before physics are applied and once per frame.
+	void FixedUpdate () {
+
+		float moveHorizontal = Input.GetAxis("Horizontal");
+		float moveVertical = Input.GetAxis("Vertical");
+		Vector3 movement = new Vector3(moveHorizontal , 0.0f, moveVertical);
+		Vector3 adjustedMovement = gameCamera.transform.TransformDirection(movement);
+		adjustedMovement.y = jump;
+		rigidbody.AddForce(adjustedMovement * speed * Time.deltaTime);
+	}
+
+	void Update () {
+		if (Input.GetKey("space")) {
+			jump = 5.0f;
+		} else {
+			jump = 0.0f;
+		}
+	}
+
+	void OnTriggerEnter(Collider other) {
+		if (other.gameObject.tag == "PickUp") {
+			other.gameObject.SetActive(false);
+		}
+	}
+}
+```
+
+The jump variable was added as a sort of "cheat" to get out of tight spots and jump over holes.
+
+
+
+
+
 3 different ways to modify the mesh:
 ![the Minecraft look](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/minecrafty.png)
 ![Merged cubes](https://dl.dropboxusercontent.com/u/18157218/Ologic%20Images/nospace.png)
