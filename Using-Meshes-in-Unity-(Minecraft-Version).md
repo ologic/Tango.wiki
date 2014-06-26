@@ -6,7 +6,7 @@ In order to use the scans from Project Tango in Unity, the meshes need to be sim
 Use [this cool tool](http://drububu.com/miscellaneous/voxelizer/index.html) to make your models look as if they were made in Minecraft. Adjust the density slider to your own discretion, but be warned: the high density slider will increase your face count and model size. Use the size slider to determine the space between blocks: for the Minecraft look, set the slider all the way to the right then pull it back as little as possible. Use the options menu to select the "OBJ" file type, and click "Group voxels as single object." Lastly, after saving the file, you will need to import it into Meshlab and flip all of the faces. Use the "Select Connected Components in a Region" tool from the Edit menu and then Filter -> Normals, Curvatures and Orientation -> Invert Faces Orientation. Export this mesh as an OBJ file, and you're all set for Unity!
 
 **Creating the game:**
-Follow the instructions from [this tutorial](http://unity3d.com/learn/tutorials/projects/roll-a-ball) to create a simple Unity game of a ball rolling in a plane. 
+Follow the instructions from [this tutorial](http://unity3d.com/learn/tutorials/projects/roll-a-ball) to create a simple Unity game of a ball rolling in a plane. Only the first 5 videos are necessary for this tutorial, but I highly recommend watching the whole thing.
 
 **Creating a texture:**
 To prevent your mesh from looking like a big white blob, we can use textures to give the scans personality. For a simple black and white depth look, use this path. Otherwise, you will need to import the mesh into a more comprehensive program, such as Maya, to create a UV map by hand.
