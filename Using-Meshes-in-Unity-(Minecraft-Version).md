@@ -103,7 +103,7 @@ public class PlayerController : MonoBehaviour {
 
 The jump variable was added as a sort of "cheat" to get out of tight spots and jump over holes.
 
-
+The smoothest settings are with player speed at 100 and camera rotation speed at 5.
 
 
 
