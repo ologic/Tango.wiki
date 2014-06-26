@@ -63,7 +63,7 @@ public class CameraMovement : MonoBehaviour {
 }
 ```
 
-And replace the player movement script with this so that the axis of movement are independent:
+And replace the player movement script with this so that the axes of movement are independent:
 
 ```
 using UnityEngine;
