@@ -1,6 +1,6 @@
 Everything related to the ROSTango app:
 
-* [Getting Started with ROS on Android](https://github.com/ologic/Tango/wiki/Getting-Started-with-Tango-and-ROS)
+* [Getting Started with Tango and ROS on Android](https://github.com/ologic/Tango/wiki/Getting-Started-with-Tango-and-ROS)
 
 How to have some mapping fun!
 * [Mapping Hints and Tips](https://github.com/ologic/Tango/wiki/Mapping-Hints-and-Tips)
