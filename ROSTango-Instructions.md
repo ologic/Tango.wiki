@@ -44,9 +44,11 @@ export ROS_IP=<Computer IP>
 export ROS_MASTER_URI=http://$ROS_IP:11311
 roslaunch tango_bringup tango_vio.launch
 ```
+Some Pictures of Vio Running in ROS
 
-
-
+[[images/TangoVio.png]]
+[[images/TangoVio2.png]]
+[[images/TangoVio3.png]]
 
 
 
