@@ -34,6 +34,8 @@ On the toolbar click on an example app to build and run
 Connect your Tango Phone or Tablet and click the Play button on the toolbar 
 [[images/RunApp.png]]
 
+## Running the App and visualizing the data
+
 
 
 
