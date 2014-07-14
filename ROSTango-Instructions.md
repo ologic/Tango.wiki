@@ -10,14 +10,24 @@ Start android studio`studio.sh`
 
 Close any open project with File -> Close Project
 
-On the Welcome Screen click on the Open Project option
+On the Welcome Screen click on Open Project
 [[images/OpenProject.png]]
+
+Navigate to `<Root of Repository>/ROSTango/src/rostango/build.gradle` and click OK
 [[images/OpenProject2.png]]
+
+Keep the default options on the Import Gradle dialog and click OK
 [[images/ImportGradle.png]]
+
+Open the Existing Project
 [[images/ImportGradle2.png]]
+
+On the toolbar click on an example app to build and run
 [[images/SelectBuild.png]]
+
+Connect your Tango Phone or Tablet and click the Play button on the toolbar 
 [[images/RunApp.png]]
-TBD - Fill this in with pictures and instructions on running the ROS VIO node.
+
 
 
 
