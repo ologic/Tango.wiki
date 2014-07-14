@@ -35,6 +35,15 @@ Connect your Tango Phone or Tablet and click the Play button on the toolbar
 [[images/RunApp.png]]
 
 ## Running the App and visualizing the data
+Before running the commands below make sure that your computer and the phone are on the same Local Network
+
+```
+cd <Root of Repository>/ROSTango
+source devel/setup.bash
+export ROS_IP=<Computer IP>
+export ROS_MASTER_URI=http://$ROS_IP:11311
+roslaunch tango_bringup tango_vio.launch
+```
 
 
 
