@@ -6,8 +6,10 @@
 Once you have pulled down the ROSTango project, you can build it and run it.
 
 ## Build Catkin Workspace
-`cd <Root Of Repository>/ROSTango`
-`catkin_make`
+```
+cd <Root Of Repository>/ROSTango
+catkin_make
+```
 
 ## Open Project in Android Studio
 Start android studio`studio.sh`
