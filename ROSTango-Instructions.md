@@ -13,6 +13,8 @@ Close any open project with File -> Close Project
 On the Welcome Screen click on the Open Project option
 [[images/OpenProject.png]]
 [[images/OpenProject2.png]]
+[[images/ImportGradle.png]]
+[[images/ImportGradle2.png]]
 TBD - Fill this in with pictures and instructions on running the ROS VIO node.
 
 
