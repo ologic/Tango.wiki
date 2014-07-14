@@ -6,12 +6,12 @@
 Once you have pulled down the ROSTango project, you can build it and run it.
 
 ## Open Project in Android Studio
-*Start android studio`studio.sh`
+Start android studio`studio.sh`
 
 Close any open project with File -> Close Project
 
 On the Welcome Screen click on the Open Project option
-
+[[images/OpenProject.png]]
 TBD - Fill this in with pictures and instructions on running the ROS VIO node.
 
 
