@@ -50,6 +50,8 @@ Some Pictures of Vio Running in ROS
 [[images/TangoVio2.png]]
 [[images/TangoVio3.png]]
 
+Video Clip:
+[Video Clip of VIO](https://www.youtube.com/watch?v=24CjqwJamXM&feature=youtu.be)
 
 
 
