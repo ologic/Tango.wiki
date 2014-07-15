@@ -9,10 +9,10 @@ The Classes useful to publish VIO data over ROS are contained in the com.ologici
 List of Classes:
 
 - TangoOdomPublisher
-    - Uses ConnectedNode as well as Rraw Vio data to publish an Odometry message
+    - Uses ConnectedNode as well as raw Vio data to publish an Odometry message
 - TangoPosePublisher
-    - Uses ConnectedNode as well as Rraw Vio data to publish an Pose message
+    - Uses ConnectedNode as well as raw Vio data to publish an Pose message
 - TangoTfPublisher
-    - Uses ConnectedNode as well as Rraw Vio data to publish an TF message
+    - Uses ConnectedNode as well as raw Vio data to publish an TF message
 - VioNode
     - Gets Vio Data and passes it to the three publishers.
