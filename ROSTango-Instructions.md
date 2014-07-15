@@ -52,6 +52,7 @@ Some Pictures of Vio Running in ROS
 
 Video Clip:
 [Video Clip of VIO](https://www.youtube.com/watch?v=24CjqwJamXM&feature=youtu.be)
+<iframe width="420" height="315" src="//www.youtube.com/embed/24CjqwJamXM" frameborder="0" allowfullscreen></iframe>
 
 
 
