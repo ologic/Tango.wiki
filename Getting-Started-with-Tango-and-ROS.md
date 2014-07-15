@@ -104,3 +104,5 @@ Some documentation is at:
 
 Now you are ready to go!  Import your new project into Android Studio and viola!  You are ready to write some ROS nodes!
 
+Now you are also ready to proceed to building the ROSTango application and libraries, and start fooling around with publishing VIO to ROS.
+[ROSTango Instructions](https://github.com/ologic/Tango/wiki/ROSTango-Instructions)
