@@ -34,7 +34,7 @@ On the toolbar click on an example app to build and run
 Connect your Tango Phone or Tablet and click the Play button on the toolbar 
 [[images/RunApp.png]]
 
-## Running the App and visualizing the data
+## Running the Vio App
 Before running the commands below make sure that your computer and the phone are on the same Local Network
 
 ```
@@ -44,6 +44,11 @@ export ROS_IP=<Computer IP>
 export ROS_MASTER_URI=http://$ROS_IP:11311
 roslaunch tango_bringup tango_vio.launch
 ```
+
+This will bringup the necessary ROS nodes as well as rviz so that you can visualize the vio data.
+
+Now on the phone start the TangoVio App and enter `http://<Computer IP>:11311` as the ROS_MASTER_URI and click connect.
+
 Some Pictures of Vio Running in ROS
 
 [[images/TangoVio.png]]
