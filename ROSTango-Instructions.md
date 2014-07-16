@@ -1,10 +1,10 @@
 **These instructions require you to have followed the getting started wiki page:** https://github.com/ologic/Tango/wiki/Getting-Started-with-Tango-and-ROS
 
 ## Pull Repository
-`
+```
 cd ~/rjandroid/android/src
 git clone https://github.com/ologic/Tango.git ROSTango
-`
+````
 
 Once you have pulled down the ROSTango project, you can build it and run it.
 
