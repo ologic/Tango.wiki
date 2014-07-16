@@ -10,7 +10,6 @@ Otherwise, make sure you have the latest release of Hydro on your system.
 ## Install Supporting Tools
 
 You'll need catkin, ros (for the setup.bash variables) and a few message packages to ensure it all compiles. Ensure you include any other msg packages you are likely to use in your android applications.
-You'll need catkin, ros (for the setup.bash variables) and a few message packages to ensure it all compiles. Ensure you include any other msg packages you are likely to use in your android applications.
 
 ```
 > sudo apt-get install ros-hydro-catkin ros-hydro-ros ros-hydro-common-msgs
