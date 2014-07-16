@@ -15,6 +15,10 @@ catkin_make
 ```
 
 ## Open Project in Android Studio
+Source your workspace before starting android studio
+```
+source ~/rjandroid/devel/setup.sh
+```
 Start android studio`studio.sh`
 
 Close any open project with File -> Close Project
