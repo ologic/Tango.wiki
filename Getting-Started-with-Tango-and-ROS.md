@@ -31,7 +31,7 @@ or when that is not possible, fall back to pip:
 Follow instructions here:
 http://wiki.ros.org/sig/Rosjava/Android%20Studio/Download
 
-When you launch Android Studio for the first time, make sure you check for upgrades, and have the latest Canary release.  Version 0.5.2 will NOT work properly.  At the time of this writing it is 0.6.1 is the latest version.  Do the online update and restart.
+When you launch Android Studio for the first time, make sure you check for upgrades, and have the latest Canary release.  Version 0.5.2 will NOT work properly.  ~~At the time of this writing it is 0.6.1 is the latest version.  Do the online update and restart.~~ You must download version 0.6.1 older or newer versions will not work. (Issue #2)
 
 Make sure you have the following SDK pieces for Android installed:
 * Android Tools - Android SDK Build-tools 19.1
