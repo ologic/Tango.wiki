@@ -2,7 +2,7 @@
 
 ## Pull Repository
 ```
-cd ~/rjandroid/android/src
+cd ~/rjandroid/src
 git clone https://github.com/ologic/Tango.git ROSTango
 ````
 
