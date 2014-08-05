@@ -44,6 +44,16 @@ Connect your Tango Phone or Tablet and click the Play button on the toolbar
 ## Running the Vio App
 Before running the commands below make sure that your computer and the phone are on the same Local Network
 
+In a terminal start a roscore instance.
+
+```
+export ROS_IP=<Computer IP>
+export ROS_MASTER_URI=http://$ROS_IP:11311
+roscore
+```
+
+In a new terminal
+
 ```
 cd <Root of Repository>/ROSTango
 source devel/setup.bash
@@ -56,6 +66,15 @@ This will bringup the necessary ROS nodes as well as rviz so that you can visual
 
 Now on the phone start the TangoVio App and enter `http://<Computer IP>:11311` as the ROS_MASTER_URI and click connect.
 
+To view the ros messages that the TangoVio App is publishing on the command line try the following in a new terminal.  Press control-c to stop the rostopic echo commands.
+
+```
+export ROS_IP=<Computer IP>
+export ROS_MASTER_URI=http://$ROS_IP:11311
+rostopic list
+rostopic echo /tango_pose
+rostopic echo /odom_visual
+```
 Some Pictures of Vio Running in ROS
 
 [[images/TangoVio.png]]
