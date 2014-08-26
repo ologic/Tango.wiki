@@ -1,6 +1,6 @@
 This page tells how to setup a workspace to build ROSJava for use with the Project Tango Phone or Tablet:
 
-## Install Ros Hydro on Ubuntu
+## Install ROS Hydro on Ubuntu
 
 If you need to make a new installation of ROS Hydro, follow the instructions here:
 http://wiki.ros.org/hydro/Installation/Ubuntu
@@ -9,7 +9,7 @@ Otherwise, make sure you have the latest release of Hydro on your system.
 
 ## Install Supporting Tools
 
-You'll need catkin, ros (for the setup.bash variables) and a few message packages to ensure it all compiles. Ensure you include any other msg packages you are likely to use in your android applications.
+You'll need catkin, ros (for the setup.bash variables), and a few message packages to ensure it all compiles. Ensure you include any other msg packages you are likely to use in your android applications.
 
 ```
 > sudo apt-get install ros-hydro-catkin ros-hydro-ros ros-hydro-common-msgs
@@ -27,7 +27,7 @@ If that is not possible, fall back to pip:
 > sudo pip install -U wstool
 ```
 
-## Install & Configure Android Studio
+## Install and Configure Android Studio
 
 Follow instructions here:
 http://wiki.ros.org/sig/Rosjava/Android%20Studio/Download
@@ -45,15 +45,16 @@ Android Studio will attempt to put an entire copy of the Android SDK in a sub-di
 
 Add android-studio to your $PATH in your .bashrc
 
-Make SURE your $ANDROID_HOME = the location of your SDK in your .bashrc
+Make SURE your $ANDROID_HOME is the location of your SDK in your .bashrc
 
-Launch AndroidStudio
+Launch AndroidStudio:
+
 ```
 > studio.sh
 ```
-Change via the menu items when it starts:
+Change the following via the startup menu items:
 Configure->Project Defaults->Project Structure
-Change your Android SDK Location and the JDK location to point to the SDK, and also your jvm location.  I like to use Java 1.6.0_45 (Java HotSpot(TM) 64-Bit Server VM located in /usr/lib/jvm/default-java
+Change your Android SDK Location and the JDK location to point to the SDK, and also your jvm location.  I like to use Java 1.6.0_45 (Java HotSpot(TM) 64-Bit Server VM located in /usr/lib/jvm/default-java).  
 
 ## Install ROSJava and set up ROSJava Android
 ```
@@ -65,6 +66,7 @@ Change your Android SDK Location and the JDK location to point to the SDK, and a
 ```
 
 Now install the ROS Java Android workspace:
+
 ```
 > mkdir -p ~/rjandroid
 > wstool init -j4 ~/rjandroid/src https://raw.github.com/rosjava/rosjava/hydro/android_core.rosinstall
@@ -73,7 +75,8 @@ Now install the ROS Java Android workspace:
 > catkin_make
 ```
 
-Test out your new workspace by loading a sample project into Android Studio:
+Test out your new workspace by loading a sample project into Android Studio.  Launch Android Studio:
+
 ```
 > studio.sh
 ```
@@ -102,7 +105,7 @@ Some documentation is at:
 > catkin_make
 ```
 
-Now you are ready to go!  Import your new project into Android Studio and viola!  You are ready to write some ROS nodes!
+Now you are ready to go!  Import your new project into Android Studio and voila!  You are ready to write some ROS nodes!
 
 Now you are also ready to proceed to building the ROSTango application and libraries, and start fooling around with publishing VIO to ROS.
 [ROSTango Instructions](https://github.com/ologic/Tango/wiki/ROSTango-Instructions)
