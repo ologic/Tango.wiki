@@ -15,12 +15,13 @@ You'll need catkin, ros (for the setup.bash variables) and a few message package
 > sudo apt-get install ros-hydro-catkin ros-hydro-ros ros-hydro-common-msgs
 ```
 
-You will also need wstool.
+You will also need wstool:
 
 ```
 > sudo apt-get install python-wstool
 ```
-or when that is not possible, fall back to pip:
+
+If that is not possible, fall back to pip:
 
 ```
 > sudo pip install -U wstool
@@ -31,7 +32,7 @@ or when that is not possible, fall back to pip:
 Follow instructions here:
 http://wiki.ros.org/sig/Rosjava/Android%20Studio/Download
 
-When you launch Android Studio for the first time, make sure you check for upgrades, and have the latest Canary release.  Version 0.5.2 will NOT work properly.  ~~At the time of this writing it is 0.6.1 is the latest version.  Do the online update and restart.~~ You must download version 0.6.1 older or newer versions will not work. (Issue #2)
+When you launch Android Studio for the first time, make sure you check for upgrades, and have the latest Canary release.  Version 0.5.2 will NOT work properly.  ~~At the time of this writing it is 0.6.1 is the latest version.  Do the online update and restart.~~ You must download version 0.6.1; older or newer versions will not work. (Issue #2)
 
 Make sure you have the following SDK pieces for Android installed:
 * Android Tools - Android SDK Build-tools 19.1
@@ -54,7 +55,7 @@ Change via the menu items when it starts:
 Configure->Project Defaults->Project Structure
 Change your Android SDK Location and the JDK location to point to the SDK, and also your jvm location.  I like to use Java 1.6.0_45 (Java HotSpot(TM) 64-Bit Server VM located in /usr/lib/jvm/default-java
 
-## Install ROSJava and setup ROSJava Android
+## Install ROSJava and set up ROSJava Android
 ```
 > mkdir -p ~/rosjava
 > wstool init -j4 ~/rosjava/src https://raw.github.com/rosjava/rosjava/hydro/rosjava.rosinstall
