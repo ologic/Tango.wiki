@@ -10,7 +10,7 @@ Once you have pulled down the ROSTango project, you can build it and run it.
 
 ## Build Catkin Workspace
 ```
-cd <Root Of Repository>/ROSTango
+cd ~/rjandroid/src/ROSTango/ROSTango
 catkin_make
 ```
 
