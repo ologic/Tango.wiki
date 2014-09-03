@@ -44,7 +44,7 @@ Connect your Tango device and click the Play button on the toolbar.
 ## Running the Vio App
 Before running the commands below, ensure your computer and the Tango device are on the same Local Network.  
 
-In a terminal, start a roscore instance.
+First, in a terminal, start a roscore instance.
 
 ```
 export ROS_IP=<Computer IP>
@@ -52,7 +52,7 @@ export ROS_MASTER_URI=http://$ROS_IP:11311
 roscore
 ```
 
-In a new terminal:
+Then, in a new terminal:
 
 ```
 cd <Root of Repository>/ROSTango
