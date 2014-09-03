@@ -1,0 +1,87 @@
+**These instructions require you to have followed the getting started wiki page:** https://github.com/ologic/Tango/wiki/Getting-Started-with-Tango-and-ROS
+
+## Pull Repository
+```
+cd ~/rjandroid/src
+git clone https://github.com/ologic/Tango.git ROSTango
+````
+
+Once you have pulled down the ROSTango project, you can build it and run it.
+
+## Build Catkin Workspace
+```
+cd ~/rjandroid/src/ROSTango/ROSTango
+catkin_make
+```
+
+## Open Project in Android Studio
+Source your workspace before starting android studio.  
+```
+source ~/rjandroid/devel/setup.sh
+```
+Next, start Android Studio, and close any open project with File -> Close Project.  
+```
+studio.sh
+```
+On the Welcome Screen, click on Open Project.  
+[[images/OpenProject.png]]
+
+Navigate to `<Root of Repository>/ROSTango/src/rostango/build.gradle` and click OK.  
+[[images/OpenProject2.png]]
+
+Keep the default options on the Import Gradle dialog and click OK.  
+[[images/ImportGradle.png]]
+
+If an Open Project popup appears, click Open Existing Project.  
+[[images/ImportGradle2.png]]
+
+On the toolbar, select the tango_vio app to build and run.  
+[[images/SelectBuild.png]]
+
+Connect your Tango device and click the Play button on the toolbar.  
+[[images/RunApp.png]]
+
+## Running the Vio App
+Before running the commands below, ensure your computer and the Tango device are on the same Local Network.  
+
+In a terminal, start a roscore instance.
+
+```
+export ROS_IP=<Computer IP>
+export ROS_MASTER_URI=http://$ROS_IP:11311
+roscore
+```
+
+In a new terminal:
+
+```
+cd <Root of Repository>/ROSTango
+source devel/setup.bash
+export ROS_IP=<Computer IP>
+export ROS_MASTER_URI=http://$ROS_IP:11311
+roslaunch tango_bringup tango_vio.launch
+```
+
+This will launch the necessary ROS nodes, as well as rviz for visualization of the vio data.
+
+Now, on the Tango device, start the Tango Vio app, enter `http://<Computer IP>:11311` as the ROS_MASTER_URI, and click Connect.
+
+To view the ROS messages published by the Tango Vio app, try the following in a new terminal (press Ctrl-C to stop seeing messages):
+
+```
+export ROS_IP=<Computer IP>
+export ROS_MASTER_URI=http://$ROS_IP:11311
+rostopic list
+rostopic echo /tango_pose
+rostopic echo /odom_visual
+```
+Some pictures of Vio running in ROS:
+
+[[images/TangoVio.png]]
+[[images/TangoVio2.png]]
+[[images/TangoVio3.png]]
+
+Video clips:
+
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/24CjqwJamXM/0.jpg)](http://www.youtube.com/watch?v=24CjqwJamXM)
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/XeCtRPRwr3g/0.jpg)](http://www.youtube.com/watch?v=XeCtRPRwr3g)
