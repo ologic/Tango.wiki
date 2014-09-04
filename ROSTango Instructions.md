@@ -53,7 +53,7 @@ First, in a terminal, start a roscore instance.
 > roscore
 ```
 
-Then, in a new terminal:
+Then, in a new terminal if you are using a Tango Phone (Peanut):
 
 ```
 > cd <Root of Repository>/ROSTango
@@ -62,8 +62,17 @@ Then, in a new terminal:
 > export ROS_MASTER_URI=http://$ROS_IP:11311
 > roslaunch tango_bringup tango_vio.launch
 ```
+Then, in a new terminal if you are using a Tango Tablet (Yellowstone):
 
-This will launch the necessary ROS nodes, as well as rviz for visualization of the vio data.
+```
+> cd <Root of Repository>/ROSTango
+> source devel/setup.bash
+> export ROS_IP=<Computer IP>
+> export ROS_MASTER_URI=http://$ROS_IP:11311
+> roslaunch tango_bringup tango_vio_ys.launch
+```
+
+This will launch the necessary ROS nodes, as well as rviz for visualization of the vio data.  Note these launch scripts are different, as the 3D models and axis setups are different on the two devices.
 
 Now, on the Tango device, start the Tango Vio app, enter `http://<Computer IP>:11311` as the ROS_MASTER_URI, and click Connect.
 
@@ -76,7 +85,7 @@ To view the ROS messages published by the Tango Vio app, try the following in a 
 > rostopic echo /tango_pose
 > rostopic echo /odom_visual
 ```
-Some pictures of Vio running in ROS:
+Some pictures of Vio running in ROS on the Phone (Peanut):
 
 [[images/TangoVio.png]]
 [[images/TangoVio2.png]]
