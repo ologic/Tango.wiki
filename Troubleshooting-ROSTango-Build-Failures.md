@@ -111,3 +111,4 @@ If you're experiencing another type of build issue, or these solutions don't see
 
 * ROSJava documentation on the ROS Wiki:  http://wiki.ros.org/rosjava
 * Whether to use catkin or gradle:  http://wiki.ros.org/rosjava/Tutorials/hydro/To%20Build%20with%20Catkin%20or%20Gradle
+* More ROSJava documentation:  http://rosjava.github.io/rosjava_core/hydro/index.html
