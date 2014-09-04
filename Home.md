@@ -3,6 +3,7 @@ Everything related to the ROSTango app:
 * [Getting Started with Tango and ROS on Android](https://github.com/ologic/Tango/wiki/Getting-Started-with-Tango-and-ROS)
 * [ROSTango Build and Running Instructions](https://github.com/ologic/Tango/wiki/ROSTango-Instructions)
 * [Tango Vio Pictures](https://github.com/ologic/Tango/wiki/Tango-Vio-Ros)
+* [Troubleshooting ROSTango Build Failures](https://github.com/ologic/Tango/wiki/Troubleshooting-ROSTango-Build-Failures)
 
 ROSTango Demo Videos (YouTube):
 * [ROSTango Node Initial Demo](http://youtu.be/vBb-aYgpdfU?list=UUJg4i0NSPMYbCO2LoojWzug)
