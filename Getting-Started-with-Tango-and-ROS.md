@@ -1,4 +1,4 @@
-This page tells how to setup a workspace to build ROSJava for use with the Project Tango Phone or Tablet:
+This page explains how to set up a workspace to build ROSJava for use with the Project Tango Phone or Tablet.  
 
 ## Install ROS Hydro on Ubuntu
 
@@ -32,7 +32,7 @@ If that is not possible, fall back to pip:
 Follow instructions here:
 http://wiki.ros.org/sig/Rosjava/Android%20Studio/Download
 
-When you launch Android Studio for the first time, make sure you check for upgrades, and have the latest Canary release.  Version 0.5.2 will NOT work properly.  ~~At the time of this writing it is 0.6.1 is the latest version.  Do the online update and restart.~~ You must download version 0.6.1; older or newer versions will not work. (Issue #2)
+When you launch Android Studio for the first time, make sure you check for upgrades, and have the latest Canary release.  Version 0.5.2 will NOT work properly.  ~~At the time of this writing 0.6.1 is the latest version.  Do the online update and restart.~~ You must download version 0.6.1; older or newer versions will not work. (Issue #2)
 
 Make sure you have the following SDK pieces for Android installed:
 * Android Tools - Android SDK Build-tools 19.1
@@ -43,20 +43,16 @@ Make sure you have the following SDK pieces for Android installed:
 * Android Support Repository
 * Android Support Library
 
-Android Studio will attempt to put an entire copy of the Android SDK in a sub-directory of wherever you install Android Studio. If you already have been using Eclipse for Android development, and perhaps already have the Android SDK installed, you don't need to go through the huge download hassle of having two copies of the SDK.  When you launch Android Studio for the first time without a project open, you have the option of configuring Android Studio to use a pre-determined SDK location.
+Android Studio will attempt to put an entire copy of the Android SDK in a sub-directory of wherever you install Android Studio. If you have already been using Eclipse for Android development, or for some other reason already have the Android SDK installed, you don't need to go through the download hassle of having two copies of the SDK.  When you launch Android Studio for the first time without a project open, you have the option of configuring Android Studio to use a pre-determined SDK location.
 
-Add android-studio to your $PATH in your .bashrc
+Add android-studio to your `$PATH` in your `.bashrc`, and make sure your `$ANDROID_HOME` is the location of your SDK in your `.bashrc`.  
 
-Make SURE your $ANDROID_HOME is the location of your SDK in your .bashrc
-
-Launch AndroidStudio:
-
+Launch Android Studio:
 ```
 > studio.sh
 ```
-Change the following via the startup menu items:
-Configure->Project Defaults->Project Structure
-Change your Android SDK Location and the JDK location to point to the SDK, and also your jvm location.  I like to use Java 1.6.0_45 (Java HotSpot(TM) 64-Bit Server VM located in /usr/lib/jvm/default-java).  
+
+Via the startup menu items (Configure -> Project Defaults -> Project Structure), change your Android SDK Location and the JDK location to point to the SDK.  Also update your JVM location.  I like to use Java 1.6.0_45 (Java HotSpot(TM) 64-Bit Server VM located in /usr/lib/jvm/default-java).  
 
 ## Install ROSJava and set up ROSJava Android
 ```
@@ -83,9 +79,7 @@ Test out your new workspace by loading a sample project into Android Studio.  La
 > studio.sh
 ```
 
-Import project ~/rjandroid/src/android_core
-
-It will import all the sample projects into Android Studio.  If it throws any errors about SDK's missing, then you forgot to bring in all the SDK's from earlier in this documentation.  Go back into the SDK manager and load the missing ones.
+Import project ~/rjandroid/src/android_core.  This will import all the sample projects into Android Studio.  If it throws any errors about SDK's missing, then you may have forgotten to bring in all the SDKs from earlier in this page.  Go back into the SDK manager and load the missing ones.
 
 If everything goes correctly, it should build all the sample projects, and report a clean, complete build.
 
@@ -109,5 +103,4 @@ Some documentation is at:
 
 Now you are ready to go!  Import your new project into Android Studio and voila!  You are ready to write some ROS nodes!
 
-Now you are also ready to proceed to building the ROSTango application and libraries, and start fooling around with publishing VIO to ROS.
-[ROSTango Instructions](https://github.com/ologic/Tango/wiki/ROSTango-Instructions)
+You're also ready to build the ROSTango applications and libraries, and start fooling around with publishing VIO to ROS.  [ROSTango Instructions](https://github.com/ologic/Tango/wiki/ROSTango-Instructions)
