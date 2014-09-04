@@ -25,7 +25,7 @@ First, open up `~/rjandroid/src/ROSTango/ROSTango/src/rostango/build.gradle`.  T
 
 If the error persists, you may want to try to find the dependency yourself, or download it if it doesn't seem to exist.  
 
-Alternatively, you may want to simply remove the dependency in some situations (such as if the dependency's only purpose seems to be debugging software that works well).  There are a few faulty dependencies, all of which end in SNAPSHOT like the one below, where this is probably the best option.  
+Alternatively, you may want to simply remove the dependency in some situations (such as if the dependency's only purpose seems to be debugging software that works well).  There are a few faulty dependencies, which end in SNAPSHOT like the one below, where this is probably the best option.  
 ```
 A problem occurred configuring project ':tango_serial'.
 > Could not resolve all dependencies for configuration ':tango_serial:_debugCompile'.
@@ -38,7 +38,7 @@ If you want to remove a dependency altogether, find the build.gradle file for th
 
 ## Failed to find target android-19 (or any other version)
 
-Here, something is most likely trying to use an API that you haven't installed.  Make sure you've installed all the APIs from Getting Started with Tango and ROS.  If the error persists, it's probably best to download the required API using the Android SDK Manager.  
+Here, something is most likely trying to use an API that you haven't installed.  Make sure you've installed all the APIs from [Getting Started with Tango and ROS](https://github.com/ologic/Tango/wiki/Getting-Started-with-Tango-and-ROS).  If the error persists, it's probably best to download the required API using the Android SDK Manager.  
 ```
 > android
 ```
