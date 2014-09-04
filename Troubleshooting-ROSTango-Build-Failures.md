@@ -1,3 +1,5 @@
+This page describes some common causes of failure when building the ROSTango apps and suggests possible solutions.  However, this is by no means an exhaustive list.  
+
 ## Missing SDK/SDK location not found:
 
 First, make sure you installed all SDK pieces described in [Getting Started with Tango and ROS](https://github.com/ologic/Tango/wiki/Getting-Started-with-Tango-and-ROS).  If you think you may have forgotten anything, open the Android SDK Manager and check.  
@@ -23,7 +25,7 @@ sdk.dir=/opt/android-studio/sdk
 
 First, open up `~/rjandroid/src/ROSTango/ROSTango/src/rostango/build.gradle`.  There should be a call to at least one of `mavenCentral()` and `mavenLocal()` in the repositories section (under buildscript).  If only `mavenLocal()` is present, add `mavenCentral()` directly above it.  If that doesn't work, try commenting out `mavenLocal()`.  
 
-If the error persists, you may want to try to find the dependency yourself, or download it if it doesn't seem to exist.  
+If the error persists, you may want to try to locate the dependency yourself (and then persuade gradle that it is in fact present), or download it if it really doesn't seem to exist.  
 
 Alternatively, you may want to simply remove the dependency in some situations (such as if the dependency's only purpose seems to be debugging software that works well).  There are a few faulty dependencies, which end in SNAPSHOT like the one below, where this is probably the best option.  
 ```
@@ -62,4 +64,35 @@ lintOptions {
 }
 ```
 
-The project should now build despite lint errors.  You may have to repeat this process for multiple projects.  
+The project should now build despite lint errors.  You may have to repeat this process for multiple projects.  In the future, it's probably a good idea to check the lint output for any serious problems, even if lint errors don't automatically abort the build.  
+
+## Troubleshooting Tips
+
+If catkin_make isn't working, try building individual projects with gradle, seeing which fail and which don't.  To build a project (for example, tango_serial) with gradle, first `cd` to the project directory:  
+```
+> cd ~/rjandroid/src/ROSTango/ROSTango/src/rostango/tango_serial/
+```
+
+The project directory should be inside a directory containing a `gradlew` executable.  For example, `tango_serial` is under `rostango`, which contains a `gradlew`.  Try to build the project:
+```
+> ../gradlew build
+```
+
+If that fails, run the following:
+```
+../gradlew tasks
+```
+This will attempt to list the gradle commands available.  If `../gradlew tasks` fails, gradle is probably failing to find a dependency.  If `../gradlew tasks` succeeds but `../gradlew build` fails, dependencies are not an issue for that project.  This is because the first thing every gradle command tries to do is resolve dependencies.  If `../gradlew tasks` is failing at that point, try to figure out what dependency is causing trouble.  
+
+If you're at a loss as to why `../gradlew build` is failing, run
+```
+> ../gradlew clean
+```
+and try the build again.  
+
+## Useful Links
+
+If you're experiencing another type of build issue, or these solutions don't seem to be working, the following links might be able to help you.  
+
+* http://wiki.ros.org/rosjava
+* http://wiki.ros.org/rosjava/Tutorials/hydro/To%20Build%20with%20Catkin%20or%20Gradle
