@@ -80,7 +80,7 @@ The project directory should be inside a directory containing a `gradlew` execut
 
 If that fails, run the following:
 ```
-../gradlew tasks
+> ../gradlew tasks
 ```
 This will attempt to list the gradle commands available.  If `../gradlew tasks` fails, gradle is probably failing to find a dependency.  If `../gradlew tasks` succeeds but `../gradlew build` fails, dependencies are not an issue for that project.  This is because the first thing every gradle command tries to do is resolve dependencies.  If `../gradlew tasks` is failing at that point, try to figure out what dependency is causing trouble.  
 
@@ -94,5 +94,5 @@ and try the build again.
 
 If you're experiencing another type of build issue, or these solutions don't seem to be working, the following links might be able to help you.  
 
-* http://wiki.ros.org/rosjava
-* http://wiki.ros.org/rosjava/Tutorials/hydro/To%20Build%20with%20Catkin%20or%20Gradle
+* [ROSJava documentation on the ROS Wiki](http://wiki.ros.org/rosjava)
+* [Whether to use catkin or gradle](http://wiki.ros.org/rosjava/Tutorials/hydro/To%20Build%20with%20Catkin%20or%20Gradle)
