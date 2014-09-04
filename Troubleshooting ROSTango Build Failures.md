@@ -60,15 +60,15 @@ Here, something is most likely trying to use a version of the API that you haven
 
 ## Lint found errors in the project:
 
-By default, the build will abort if lint finds any issues in a project.  It's probably a good idea to check the lint report for anything particularly serious.  However, if all the issues seem minor, you may want to modify the project's build.gradle file so that the build will proceed despite errors.  Alternatively, if you're building with gradle, you could use `../gradlew assemble` instead of `../gradlew build` to skip the lint check.  (See the Troubleshooting Tips section below for more on building with gradle.)  
+By default, the build will abort if lint finds any issues in a project.  It's probably a good idea to check the lint report for anything particularly serious.  However, if all the issues seem minor, you may want to modify the project's `build.gradle` file so that the build will proceed despite errors.  Alternatively, if you're building with gradle, you could use `../gradlew assemble` instead of `../gradlew build` to skip the lint check.  (See the Troubleshooting Tips section below for more on building with gradle.)  
 
 First, determine which project is failing lint.  There should be a line in the error message resembling the following:
 ```
 Execution failed for task ':tango_serial:lint'.  
 ```
-In this case, the failing project is tango_serial.  
+In this case, the failing project is `tango_serial`.  
 
-Next, locate the project's build.gradle file.  In the case of tango_serial, this file is located at `~/rjandroid/src/ROSTango/ROSTango/src/rostango/tango_serial/build.gradle`.  Do not use the build.gradle located in rostango.  
+Next, locate the project's `build.gradle` file.  In the case of `tango_serial`, this file is located at `~/rjandroid/src/ROSTango/ROSTango/src/rostango/tango_serial/build.gradle`.  Do not use the `build.gradle` located in `rostango`.  (If you want to build the entire package using gradle, either use `./gradlew assemble` to skip the lint check or modify each project's `build.gradle`.)  
 
 Add the following to the android section:
 ```
@@ -81,7 +81,7 @@ The project should now build despite lint errors.  You may have to repeat this p
 
 ## Troubleshooting Tips
 
-If catkin_make isn't working, try building individual projects with gradle, seeing which fail and which don't.  To build a project (for example, tango_serial) with gradle, first `cd` to the project directory:  
+If `catkin_make` isn't working, try building individual projects using the gradle wrapper, seeing which fail and which don't.  To build a project (for example, `tango_serial`) with gradle, first `cd` to the project directory:  
 ```
 > cd ~/rjandroid/src/ROSTango/ROSTango/src/rostango/tango_serial/
 ```
@@ -103,7 +103,7 @@ If you're at a loss as to why `../gradlew build` is failing, run
 ```
 and try the build again.  
 
-If you'd like to use gradle to build an entire package containing multiple gradle projects (e.g. rostango), you'll need to use `./gradlew assemble` instead of `./gradlew build` to skip the lint check, as the build.gradle modification described above won't work at the package level.  
+If you'd like to use gradle to build an entire package containing multiple gradle projects (e.g. `rostango`), you'll need to use `./gradlew assemble` instead of `./gradlew build` (from the package directory) to skip the lint check, as the `build.gradle` modification described above won't work at the package level.  
 
 ## Useful Links
 
