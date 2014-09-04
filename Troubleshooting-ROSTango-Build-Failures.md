@@ -7,9 +7,10 @@ Common errors:
 * [Failed to parse SDK](https://github.com/ologic/Tango/wiki/Troubleshooting-ROSTango-Build-Failures#failed-to-parse-sdk)
 * [Could not resolve all dependencies](https://github.com/ologic/Tango/wiki/Troubleshooting-ROSTango-Build-Failures#could-not-resolve-all-dependencies)
 * [Failed to find target android-19 (or any other version)](https://github.com/ologic/Tango/wiki/Troubleshooting-ROSTango-Build-Failures#failed-to-find-target-android-19-or-any-other-version)
-* [Lint found errors in the project; aborting build](https://github.com/ologic/Tango/wiki/Troubleshooting-ROSTango-Build-Failures#lint-found-errors-in-the-project-aborting-build)
+* [Lint found errors in the project](https://github.com/ologic/Tango/wiki/Troubleshooting-ROSTango-Build-Failures#lint-found-errors-in-the-project)
 
 [Troubleshooting Tips](https://github.com/ologic/Tango/wiki/Troubleshooting-ROSTango-Build-Failures#troubleshooting-tips)
+
 [Useful Links](https://github.com/ologic/Tango/wiki/Troubleshooting-ROSTango-Build-Failures#useful-links)
 
 ## Missing SDK/SDK location not found:
@@ -57,7 +58,7 @@ Here, something is most likely trying to use an API that you haven't installed. 
 > android
 ```
 
-## Lint found errors in the project; aborting build:
+## Lint found errors in the project:
 
 By default, the build will abort if lint finds any issues in a project.  It's probably a good idea to check the lint report for anything particularly serious.  However, if all the issues seem minor, you may want to modify the project's build.gradle file so that the build will proceed despite errors.  
 
