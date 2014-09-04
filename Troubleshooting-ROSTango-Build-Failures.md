@@ -95,7 +95,7 @@ If that fails, run the following:
 ```
 > ../gradlew tasks
 ```
-This will attempt to list the gradle commands available.  If `../gradlew tasks` fails, gradle is probably failing to find a dependency.  If `../gradlew tasks` succeeds but `../gradlew build` fails, dependencies are not an issue for that project.  This is because the first thing every gradle command tries to do is resolve dependencies.  If `../gradlew tasks` is failing at that point, try to figure out what dependency is causing trouble.  
+This will attempt to list the available gradle wrapper commands.  If `../gradlew tasks` fails, gradle is probably failing to find a dependency.  If `../gradlew tasks` succeeds but `../gradlew build` fails, dependencies are not an issue for that project.  This is because the first thing every gradle command tries to do is resolve dependencies.  If commands are failing when they attempt to resolve dependencies, try to figure out what dependency is causing trouble.  
 
 If you're at a loss as to why `../gradlew build` is failing, run
 ```
