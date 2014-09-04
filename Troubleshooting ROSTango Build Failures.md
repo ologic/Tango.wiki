@@ -2,7 +2,7 @@ This page describes some common causes of failure when building the ROSTango app
 
 ## Missing SDK/SDK location not found:
 
-First, make sure you installed all SDK pieces described in [Getting Started with Tango and ROS](https://github.com/ologic/Tango/wiki/Getting-Started-with-Tango-and-ROS).  If you think you may have forgotten anything, open the Android SDK Manager and check.  
+First, make sure you installed all SDK pieces described in [Getting Started with Tango and ROS](https://github.com/ologic/Tango/wiki/Getting-Started-with-Tango-and-ROS#install-and-configure-android-studio).  If you think you may have forgotten anything, open the Android SDK Manager and check.  
 ```
 > android
 ```
