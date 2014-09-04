@@ -2,26 +2,27 @@
 
 ## Pull Repository
 ```
-cd ~/rjandroid/src
-git clone https://github.com/ologic/Tango.git ROSTango
+> cd ~/rjandroid/src
+> git clone https://github.com/ologic/Tango.git ROSTango
 ````
 
 Once you have pulled down the ROSTango project, you can build it and run it.
 
 ## Build Catkin Workspace
 ```
-cd ~/rjandroid/src/ROSTango/ROSTango
-catkin_make
+> cd ~/rjandroid/src/ROSTango/ROSTango
+> catkin_make
 ```
+If this catkin_make fails, [Troubleshooting ROSTango Build Failures](https://github.com/ologic/Tango/wiki/Troubleshooting-ROSTango-Build-Failures) might prove useful.  
 
 ## Open Project in Android Studio
-Source your workspace before starting android studio.  
+Source your workspace before starting Android Studio.  
 ```
-source ~/rjandroid/devel/setup.sh
+> source ~/rjandroid/devel/setup.sh
 ```
 Next, start Android Studio, and close any open project with File -> Close Project.  
 ```
-studio.sh
+> studio.sh
 ```
 On the Welcome Screen, click on Open Project.  
 [[images/OpenProject.png]]
@@ -35,7 +36,7 @@ Keep the default options on the Import Gradle dialog and click OK.
 If an Open Project popup appears, click Open Existing Project.  
 [[images/ImportGradle2.png]]
 
-On the toolbar, select the tango_vio app to build and run.  
+On the toolbar, select an app to build and run.  
 [[images/SelectBuild.png]]
 
 Connect your Tango device and click the Play button on the toolbar.  
@@ -47,19 +48,19 @@ Before running the commands below, ensure your computer and the Tango device are
 First, in a terminal, start a roscore instance.
 
 ```
-export ROS_IP=<Computer IP>
-export ROS_MASTER_URI=http://$ROS_IP:11311
-roscore
+> export ROS_IP=<Computer IP>
+> export ROS_MASTER_URI=http://$ROS_IP:11311
+> roscore
 ```
 
 Then, in a new terminal:
 
 ```
-cd <Root of Repository>/ROSTango
-source devel/setup.bash
-export ROS_IP=<Computer IP>
-export ROS_MASTER_URI=http://$ROS_IP:11311
-roslaunch tango_bringup tango_vio.launch
+> cd <Root of Repository>/ROSTango
+> source devel/setup.bash
+> export ROS_IP=<Computer IP>
+> export ROS_MASTER_URI=http://$ROS_IP:11311
+> roslaunch tango_bringup tango_vio.launch
 ```
 
 This will launch the necessary ROS nodes, as well as rviz for visualization of the vio data.
@@ -69,11 +70,11 @@ Now, on the Tango device, start the Tango Vio app, enter `http://<Computer IP>:1
 To view the ROS messages published by the Tango Vio app, try the following in a new terminal (press Ctrl-C to stop seeing messages):
 
 ```
-export ROS_IP=<Computer IP>
-export ROS_MASTER_URI=http://$ROS_IP:11311
-rostopic list
-rostopic echo /tango_pose
-rostopic echo /odom_visual
+> export ROS_IP=<Computer IP>
+> export ROS_MASTER_URI=http://$ROS_IP:11311
+> rostopic list
+> rostopic echo /tango_pose
+> rostopic echo /odom_visual
 ```
 Some pictures of Vio running in ROS:
 
