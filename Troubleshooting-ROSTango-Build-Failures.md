@@ -1,5 +1,16 @@
 This page describes some common causes of failure when building the ROSTango apps and suggests possible solutions.  However, this is by no means an exhaustive list.  
 
+### Table of Contents
+
+Common errors:
+* [Missing SDK/SDK location not found](https://github.com/ologic/Tango/wiki/Troubleshooting-ROSTango-Build-Failures#missing-sdksdk-location-not-found)
+* [Failed to parse SDK](https://github.com/ologic/Tango/wiki/Troubleshooting-ROSTango-Build-Failures#failed-to-parse-sdk)
+* [Could not resolve all dependencies](https://github.com/ologic/Tango/wiki/Troubleshooting-ROSTango-Build-Failures#could-not-resolve-all-dependencies)
+* [Failed to find target android-19 (or any other version)](https://github.com/ologic/Tango/wiki/Troubleshooting-ROSTango-Build-Failures#failed-to-find-target-android-19-or-any-other-version)
+* [Lint found errors in the project; aborting build](https://github.com/ologic/Tango/wiki/Troubleshooting-ROSTango-Build-Failures#lint-found-errors-in-the-project-aborting-build)
+[Troubleshooting Tips](https://github.com/ologic/Tango/wiki/Troubleshooting-ROSTango-Build-Failures#troubleshooting-tips)
+[Useful Links](https://github.com/ologic/Tango/wiki/Troubleshooting-ROSTango-Build-Failures#useful-links)
+
 ## Missing SDK/SDK location not found:
 
 First, make sure you installed all SDK pieces described in [Getting Started with Tango and ROS](https://github.com/ologic/Tango/wiki/Getting-Started-with-Tango-and-ROS#install-and-configure-android-studio).  If you think you may have forgotten anything, open the Android SDK Manager and check.  
@@ -38,14 +49,14 @@ A problem occurred configuring project ':tango_serial'.
 ```
 If you want to remove a dependency altogether, find the build.gradle file for the correct project (in this case, `tango_serial`), locate the dependencies section, and comment out the dependency you wish to remove.  
 
-## Failed to find target android-19 (or any other version)
+## Failed to find target android-19 (or any other version):
 
-Here, something is most likely trying to use an API that you haven't installed.  Make sure you've installed all the APIs from [Getting Started with Tango and ROS](https://github.com/ologic/Tango/wiki/Getting-Started-with-Tango-and-ROS).  If the error persists, it's probably best to download the required API using the Android SDK Manager.  
+Here, something is most likely trying to use an API that you haven't installed.  Make sure you've installed all the APIs from [Getting Started with Tango and ROS](https://github.com/ologic/Tango/wiki/Getting-Started-with-Tango-and-ROS#install-and-configure-android-studio).  If the error persists, it's probably best to download the required API using Android SDK Manager.  
 ```
 > android
 ```
 
-## Lint found errors in the project; aborting build
+## Lint found errors in the project; aborting build:
 
 By default, the build will abort if lint finds any issues in a project.  It's probably a good idea to check the lint report for anything particularly serious.  However, if all the issues seem minor, you may want to modify the project's build.gradle file so that the build will proceed despite errors.  
 
