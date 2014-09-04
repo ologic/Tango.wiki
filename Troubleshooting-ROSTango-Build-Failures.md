@@ -94,5 +94,5 @@ and try the build again.
 
 If you're experiencing another type of build issue, or these solutions don't seem to be working, the following links might be able to help you.  
 
-* [ROSJava documentation on the ROS Wiki](http://wiki.ros.org/rosjava)
-* [Whether to use catkin or gradle](http://wiki.ros.org/rosjava/Tutorials/hydro/To%20Build%20with%20Catkin%20or%20Gradle)
+* ROSJava documentation on the ROS Wiki:  http://wiki.ros.org/rosjava
+* Whether to use catkin or gradle:  http://wiki.ros.org/rosjava/Tutorials/hydro/To%20Build%20with%20Catkin%20or%20Gradle
