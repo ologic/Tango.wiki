@@ -29,8 +29,7 @@ If that is not possible, fall back to pip:
 
 ## Install and Configure Android Studio
 
-Follow instructions here:
-http://wiki.ros.org/sig/Rosjava/Android%20Studio/Download
+Follow the [instructions here](http://wiki.ros.org/sig/Rosjava/Android%20Studio/Download) to download Android Studio.  
 
 When you launch Android Studio for the first time, make sure you check for upgrades, and have the latest Canary release.  Version 0.5.2 will NOT work properly.  ~~At the time of this writing 0.6.1 is the latest version.  Do the online update and restart.~~ You must download version 0.6.1; older or newer versions will not work. (Issue #2)
 
@@ -79,7 +78,7 @@ Test out your new workspace by loading a sample project into Android Studio.  La
 > studio.sh
 ```
 
-Import project ~/rjandroid/src/android_core.  This will import all the sample projects into Android Studio.  If it throws any errors about SDK's missing, then you may have forgotten to bring in all the SDKs from earlier in this page.  Go back into the SDK manager and load the missing ones.
+Import project ~/rjandroid/src/android_core.  This will import all the sample projects into Android Studio.  If it throws any errors about SDKs missing, then you may have forgotten to bring in all the SDKs from earlier in this page.  Open the Android SDK manager and load any missing ones.  If you seem to have everything, [Troubleshooting ROSTango Build Failures](https://github.com/ologic/Tango/wiki/Troubleshooting-ROSTango-Build-Failures) may help.  
 
 If everything goes correctly, it should build all the sample projects, and report a clean, complete build.
 
