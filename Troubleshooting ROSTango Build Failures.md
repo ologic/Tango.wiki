@@ -40,7 +40,7 @@ First, open up `~/rjandroid/src/ROSTango/ROSTango/src/rostango/build.gradle`.  T
 
 If the error persists, you may want to try to locate the dependency yourself (and then persuade gradle that it is in fact present), or download it if it really doesn't seem to exist.  
 
-Alternatively, you may want to simply remove the dependency in some situations (such as if the dependency's only purpose seems to be debugging software that works well).  There are a few faulty dependencies, which end in SNAPSHOT like the one below, where this is probably the best option.  
+Alternatively, you may want to simply remove the dependency in some situations (such as if the dependency's only purpose seems to be debugging software that works well).  There are a few dependencies, which end in SNAPSHOT like the one below, where this option seems best.  
 ```
 A problem occurred configuring project ':tango_serial'.
 > Could not resolve all dependencies for configuration ':tango_serial:_debugCompile'.
@@ -53,14 +53,14 @@ If you want to remove a dependency altogether, find the build.gradle file for th
 
 ## Failed to find target android-19 (or any other version):
 
-Here, something is most likely trying to use an API that you haven't installed.  Make sure you've installed all the APIs from [Getting Started with Tango and ROS](https://github.com/ologic/Tango/wiki/Getting-Started-with-Tango-and-ROS#install-and-configure-android-studio).  If the error persists, it's probably best to download the required API using Android SDK Manager.  
+Here, something is most likely trying to use a version of the API that you haven't installed.  Make sure you've installed all the APIs from [Getting Started with Tango and ROS](https://github.com/ologic/Tango/wiki/Getting-Started-with-Tango-and-ROS#install-and-configure-android-studio).  If you have all these APIs and the error persists, it's probably best to download the required API using Android SDK Manager.  
 ```
 > android
 ```
 
 ## Lint found errors in the project:
 
-By default, the build will abort if lint finds any issues in a project.  It's probably a good idea to check the lint report for anything particularly serious.  However, if all the issues seem minor, you may want to modify the project's build.gradle file so that the build will proceed despite errors.  
+By default, the build will abort if lint finds any issues in a project.  It's probably a good idea to check the lint report for anything particularly serious.  However, if all the issues seem minor, you may want to modify the project's build.gradle file so that the build will proceed despite errors.  Alternatively, if you're building with gradle, you could use `../gradlew assemble` instead of `../gradlew build` to skip the lint check.  (See the Troubleshooting Tips section below for more on building with gradle.)  
 
 First, determine which project is failing lint.  There should be a line in the error message resembling the following:
 ```
@@ -102,6 +102,8 @@ If you're at a loss as to why `../gradlew build` is failing, run
 > ../gradlew clean
 ```
 and try the build again.  
+
+If you'd like to use gradle to build an entire package containing multiple gradle projects (e.g. rostango), you'll need to use `./gradlew assemble` instead of `./gradlew build` to skip the lint check, as the build.gradle modification described above won't work at the package level.  
 
 ## Useful Links
 
