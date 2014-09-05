@@ -28,7 +28,7 @@ Make sure to start a new terminal session after changing environment variables l
 
 ## Failed to parse SDK:
 
-This error can generally be solved quite simply by creating a file in `~/rjandroid/src/ROSTango/ROSTango/src/rostango` called `local.properties` containing the following:
+This error can generally be solved quite simply by creating a file in `<Root of Repository>/ROSTango/src/rostango` called `local.properties` containing the following:
 ```
 sdk.dir=/opt/android-studio/sdk
 ```
@@ -36,11 +36,11 @@ sdk.dir=/opt/android-studio/sdk
 
 ## Could not resolve all dependencies:
 
-First, open up `~/rjandroid/src/ROSTango/ROSTango/src/rostango/build.gradle`.  There should be a call to at least one of `mavenCentral()` and `mavenLocal()` in the repositories section (under buildscript).  If only `mavenLocal()` is present, add `mavenCentral()` directly above it.  If that doesn't work, try commenting out `mavenLocal()`.  
+First, open up `<Root of Repository>/ROSTango/src/rostango/build.gradle`.  There should be a call to at least one of `mavenCentral()` and `mavenLocal()` in the repositories section (under buildscript).  If only `mavenLocal()` is present, add `mavenCentral()` directly above it.  If that doesn't work, try commenting out `mavenLocal()`.  
 
 If the error persists, you may want to try to locate the dependency yourself (and then persuade gradle that it is in fact present), or download it if it really doesn't seem to exist.  
 
-Alternatively, you may want to simply remove the dependency in some situations (such as if the dependency's only purpose seems to be debugging software that works well).  There are a few dependencies, which end in SNAPSHOT like the one below, where this option seems best.  
+Alternatively, you may want to simply remove the dependency in some situations (such as if the dependency's only purpose seems to be debugging software that works well).  There are a few dependencies, like the one below, where this option seems best.  
 ```
 A problem occurred configuring project ':tango_serial'.
 > Could not resolve all dependencies for configuration ':tango_serial:_debugCompile'.
@@ -68,7 +68,7 @@ Execution failed for task ':tango_serial:lint'.
 ```
 In this case, the failing project is `tango_serial`.  
 
-Next, locate the project's `build.gradle` file.  In the case of `tango_serial`, this file is located at `~/rjandroid/src/ROSTango/ROSTango/src/rostango/tango_serial/build.gradle`.  Do not use the `build.gradle` located in `rostango`.  (If you want to build the entire package using gradle, either use `./gradlew assemble` to skip the lint check or modify each project's `build.gradle`.)  
+Next, locate the project's `build.gradle` file.  In the case of `tango_serial`, this file is located at `<Root of Repository>/ROSTango/src/rostango/tango_serial/build.gradle`.  Do not use the `build.gradle` located in `rostango`.  (If you want to build the entire package using gradle, either use `./gradlew assemble` to skip the lint check or modify each project's `build.gradle`.)  
 
 Add the following to the android section:
 ```
@@ -83,7 +83,7 @@ The project should now build despite lint errors.  You may have to repeat this p
 
 If `catkin_make` isn't working, try building individual projects using the gradle wrapper, seeing which fail and which don't.  To build a project (for example, `tango_serial`) with gradle, first `cd` to the project directory:  
 ```
-> cd ~/rjandroid/src/ROSTango/ROSTango/src/rostango/tango_serial/
+> cd <Root of Repository>/ROSTango/src/rostango/tango_serial/
 ```
 
 The project directory should be inside a directory containing a `gradlew` executable.  For example, `tango_serial` is under `rostango`, which contains a `gradlew`.  Try to build the project:
