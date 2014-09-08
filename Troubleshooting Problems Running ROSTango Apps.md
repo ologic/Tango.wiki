@@ -2,9 +2,16 @@ This page describes some common issues with running ROSTango apps and suggests p
 
 If you're having ROSTango _build_ problems, check the [Troubleshooting ROSTango Build Failures](https://github.com/ologic/Tango/wiki/Troubleshooting-ROSTango-Build-Failures) page.  
 
+### Table of Contents
+[Standard Measures](https://github.com/ologic/Tango/wiki/Troubleshooting-Problems-Running-ROSTango-Apps#standard-measures) are an excellent first step.  
+[Alleviating Drift](https://github.com/ologic/Tango/wiki/Troubleshooting-Problems-Running-ROSTango-Apps#alleviating-drift) often helps improve map quality.  
+[Network Issues](https://github.com/ologic/Tango/wiki/Troubleshooting-Problems-Running-ROSTango-Apps#network-issues) can cause a wide range of bugs.  
+[Troubleshooting Tips](https://github.com/ologic/Tango/wiki/Troubleshooting-Problems-Running-ROSTango-Apps#troubleshooting-tips)
+[Useful Links](https://github.com/ologic/Tango/wiki/Troubleshooting-Problems-Running-ROSTango-Apps#useful-links)
+
 ## Standard Measures
 
-First, try restarting the app, rebooting the tablet, and restarting the app after rebooting.  Restart `rviz` as well if applicable.  Doing this as a first step can save you hours.  
+First, try restarting the app, rebooting the tablet, and restarting the app after rebooting.  Restart `rviz` as well if applicable.  Making this your standard first step can save you hours.  
 
 You also might want to use `rqt_graph` (successor to rxgraph) to get an idea of what's going on.  
 ```
@@ -12,7 +19,7 @@ You also might want to use `rqt_graph` (successor to rxgraph) to get an idea of 
 ```
 Restart `rqt_graph` if you restart `roscore`, but you can leave it up otherwise.  
 
-Run `roswtf` occasionally during the debug process.  
+Running `roswtf` occasionally during the debug process often provides helpful information.  
 
 ## Alleviating Drift
 
@@ -58,11 +65,11 @@ http://<Computer IP>:11311
 
 If these are wrong, export the correct values or fix the assignments in your `.bashrc`.  (Either restart the terminal or execute `source ~/.bashrc` after modifying `.bashrc`.)  
 
-If these look fine, try the network setup tips [here](http://wiki.ros.org/ROS/Troubleshooting#Network_Configuration) and [here](http://wiki.ros.org/ROS/NetworkSetup).  
+If these look fine, try the network setup tips [here](http://wiki.ros.org/ROS/Troubleshooting#Network_Configuration) and [here](http://wiki.ros.org/ROS/NetworkSetup).  If you're trying to run the Tango Vio app, make sure you're entering the correct IP address when the app starts up.  
 
 ## Troubleshooting Tips
 
-There are several diagnostic tools that I've found useful for ROS troubleshooting.  They might help you as well if your problem isn't listed here.  
+These are several diagnostic tools that I've found useful for ROS troubleshooting.  They might help you as well if your problem isn't listed here.  
 
 `roswtf` and `rqt_graph` are extremely helpful if you're not sure what's going on.  
 ```
