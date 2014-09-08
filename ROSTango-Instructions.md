@@ -46,38 +46,35 @@ Connect your Tango device and click the Play button on the toolbar.
 Before running the commands below, ensure your computer and the Tango device are on the same Local Network.  
 
 First, in a terminal, start a roscore instance.
-
 ```
 > export ROS_IP=<Computer IP>
 > export ROS_MASTER_URI=http://$ROS_IP:11311
 > roscore
 ```
 
-Then, in a new terminal if you are using a Tango Phone (Peanut):
-
+Then, in a new terminal:
 ```
 > cd <Root of Repository>/ROSTango
 > source devel/setup.bash
 > export ROS_IP=<Computer IP>
 > export ROS_MASTER_URI=http://$ROS_IP:11311
+```
+
+If you are using a Tango Phone (Peanut):
+```
 > roslaunch tango_bringup tango_vio.launch
 ```
-Then, in a new terminal if you are using a Tango Tablet (Yellowstone):
 
+If you are using a Tango Tablet (Yellowstone):
 ```
-> cd <Root of Repository>/ROSTango
-> source devel/setup.bash
-> export ROS_IP=<Computer IP>
-> export ROS_MASTER_URI=http://$ROS_IP:11311
 > roslaunch tango_bringup tango_vio_ys.launch
 ```
 
-This will launch the necessary ROS nodes, as well as rviz for visualization of the vio data.  Note these launch scripts are different, as the 3D models and axis setups are different on the two devices.
+This will launch the necessary ROS nodes, as well as rviz for visualization of vio data.  The launch scripts are different for Peanut and Yellowstone because the 3D models and axis setups are different on the phone and tablet.
 
-Now, on the Tango device, start the Tango Vio app, enter `http://<Computer IP>:11311` as the ROS_MASTER_URI, and click Connect.
+Now, on the Tango device, start the Tango Vio app, enter `http://<Computer IP>:11311` as the Robot URI, and click Connect.
 
 To view the ROS messages published by the Tango Vio app, try the following in a new terminal (press Ctrl-C to stop seeing messages):
-
 ```
 > export ROS_IP=<Computer IP>
 > export ROS_MASTER_URI=http://$ROS_IP:11311
@@ -85,6 +82,7 @@ To view the ROS messages published by the Tango Vio app, try the following in a 
 > rostopic echo /tango_pose
 > rostopic echo /odom_visual
 ```
+
 Some pictures of Vio running in ROS on the Phone (Peanut):
 
 [[images/TangoVio.png]]
