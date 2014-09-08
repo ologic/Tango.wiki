@@ -6,7 +6,7 @@ If you're having ROSTango _build_ problems, check the [Troubleshooting ROSTango 
 [Standard Measures](https://github.com/ologic/Tango/wiki/Troubleshooting-Problems-Running-ROSTango-Apps#standard-measures) are an excellent first step.  
 [Alleviating Drift](https://github.com/ologic/Tango/wiki/Troubleshooting-Problems-Running-ROSTango-Apps#alleviating-drift) often helps improve map quality.  
 [Network Issues](https://github.com/ologic/Tango/wiki/Troubleshooting-Problems-Running-ROSTango-Apps#network-issues) can cause a wide range of bugs.  
-[Troubleshooting Tips](https://github.com/ologic/Tango/wiki/Troubleshooting-Problems-Running-ROSTango-Apps#troubleshooting-tips)
+[Troubleshooting Tips](https://github.com/ologic/Tango/wiki/Troubleshooting-Problems-Running-ROSTango-Apps#troubleshooting-tips)  
 [Useful Links](https://github.com/ologic/Tango/wiki/Troubleshooting-Problems-Running-ROSTango-Apps#useful-links)
 
 ## Standard Measures
