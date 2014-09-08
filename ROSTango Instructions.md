@@ -70,7 +70,7 @@ If you are using a Tango Tablet (Yellowstone):
 > roslaunch tango_bringup tango_vio_ys.launch
 ```
 
-This will launch the necessary ROS nodes, as well as rviz for visualization of vio data.  The launch scripts are different for Peanut and Yellowstone because the 3D models and axis setups are different on the phone and tablet.
+This will launch the necessary ROS nodes, as well as rviz for visualization of vio data.  The launch scripts are different for Peanut and Yellowstone because the 3D models and axis setups are different on the phone and tablet.  Make sure you're running the correct launch file for your device.  
 
 Now, on the Tango device, start the Tango Vio app, enter `http://<Computer IP>:11311` as the Robot URI, and click Connect.
 
@@ -82,6 +82,8 @@ To view the ROS messages published by the Tango Vio app, try the following in a 
 > rostopic echo /tango_pose
 > rostopic echo /odom_visual
 ```
+
+If this setup isn't working -- for example, you can't see any messages on `/tango_pose` or `/odom_visual`, or rviz isn't displaying any movement of the Tango device -- you might find [Troubleshooting Problems Running ROSTango Apps](https://github.com/ologic/Tango/wiki/Troubleshooting-Problems-Running-ROSTango-Apps) helpful.  
 
 Some pictures of Vio running in ROS on the Phone (Peanut):
 
