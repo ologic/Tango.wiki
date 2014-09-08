@@ -47,7 +47,7 @@ WARNING The following node subscriptions are unconnected:
    * /tango_pose
 ```
 
-Run through the Standard Measures first.  If that doesn't work, check ROS_MASTER_URI and ROS_IP/ROS_HOSTNAME.  They should look something like this:
+Run through the [Standard Measures](https://github.com/ologic/Tango/wiki/Troubleshooting-Problems-with-Running-ROSTango#standard-measures) first.  If that doesn't work, check ROS_MASTER_URI and ROS_IP/ROS_HOSTNAME.  They should look something like this:
 ```
 > echo $ROS_MASTER_URI
 http://<Computer IP>:11311
@@ -58,4 +58,24 @@ http://<Computer IP>:11311
 
 If these are wrong, export the correct values or fix the assignments in your `.bashrc`.  (Either restart the terminal or execute `source ~/.bashrc` after modifying `.bashrc`.)  
 
-If these look fine, try the network setup tips [here](http://wiki.ros.org/ROS/Troubleshooting) and [here](http://wiki.ros.org/ROS/NetworkSetup).  
+If these look fine, try the network setup tips [here](http://wiki.ros.org/ROS/Troubleshooting#Network_Configuration) and [here](http://wiki.ros.org/ROS/NetworkSetup).  
+
+## Troubleshooting Tips
+
+There are several diagnostic tools that I've found useful for ROS troubleshooting.  They might help you as well if your problem isn't listed here.  
+
+`roswtf` and `rqt_graph` are extremely helpful if you're not sure what's going on.  
+```
+> roswtf
+> rosrun rqt_graph rqt_graph
+```
+You might also want to know what nodes and/or topics are running, in which case you could run `rosnode list` for a list of nodes and `rostopic list` for a list of topics.  
+
+If you think you've pinpointed the problem to a specific node, try `rosnode info /<Node Name>` to get more information about what the node is doing.  With topics, use `rostopic info /<Topic Name>`.  
+
+## Useful Links
+
+If you've exhausted the assistance this page provides, the following links might be able to help.  
+* General ROS troubleshooting tips: http://wiki.ros.org/ROS/Troubleshooting
+* Tools for debugging `tf` errors: http://wiki.ros.org/tf#Command-line_Tools
+* Network setup help: http://wiki.ros.org/ROS/NetworkSetup
