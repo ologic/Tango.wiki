@@ -29,9 +29,9 @@ If the Tango device is drifting so much as to be completely unusable, try runnin
 > adb shell cp /persist/calibration.xml /sdcard
 ```
 
-If you still have problems with drift, you could try the following:  
-* Cooling the device by putting it in the freezer often helps.  Make sure to wrap or cover the device to prevent condensation from harming it.  
-* When traversing an environment, try to ensure there are features for the device to refer to, as opposed to a flat surface such as a blank wall or floor.  
+If that doesn't work, or you still have problems with drift, you could try the following:  
+* Cooling the device by putting it in the freezer often helps.  Wrap or cover the device to prevent condensation from harming it.  
+* When traversing an environment, make sure there are features for the device to refer to, as opposed to a flat surface such as a blank wall or floor.  
 * Try not to point the device directly at light sources like ceiling lights.  External light sources interfere with the depth camera.  
 
 You might also find the tips in [Mapping Hints and Tips](https://github.com/ologic/Tango/wiki/Mapping-Hints-and-Tips) helpful, even if you're only trying to visualize vio data.  Restarting the app and/or rebooting the tablet can't hurt, either.  
