@@ -1,5 +1,7 @@
 This page describes some common causes of failure when building the ROSTango apps and suggests possible solutions.  However, this is by no means an exhaustive list.  
 
+If you're having trouble _running_ ROSTango apps, try the [Troubleshooting Problems Running ROSTango Apps](https://github.com/ologic/Tango/wiki/Troubleshooting-Problems-Running-ROSTango-Apps) page.  
+
 ### Table of Contents
 
 Common errors:
