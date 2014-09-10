@@ -13,6 +13,8 @@ If you're having ROSTango _build_ problems, check the [Troubleshooting ROSTango 
 
 First, try restarting the app, rebooting the tablet, and restarting the app after rebooting.  Restart `rviz` as well if applicable.  Making this your standard first step can save you hours.  
 
+Make sure the Tango device has WiFi turned on.  
+
 You also might want to use `rqt_graph` (successor to rxgraph) to get an idea of what's going on.  
 ```
 > rosrun rqt_graph rqt_graph
