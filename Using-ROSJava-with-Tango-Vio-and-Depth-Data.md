@@ -20,7 +20,7 @@ On Peanut, the Tango Depthimage app will publish depth data as a [sensor_msgs/Im
 
 [ROSTango Build and Running Instructions](https://github.com/ologic/Tango/wiki/ROSTango-Instructions) describes how to view vio data alone on both Peanut and Yellowstone.  
 
-To view depth data alone on Peanut, run `tango_depth.launch`.  Currently, no app publishes both depth and vio data on Peanut.  
+To view depth data alone on Peanut, run `tango_depth.launch`.  Currently, no Peanut app publishes both depth and vio data.  
 
 To view both vio and depth data on Yellowstone, run `tango_vio_depth_ys.launch`.  
 
