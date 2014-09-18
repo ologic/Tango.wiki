@@ -85,7 +85,7 @@ To view the ROS messages published by the Tango Vio app, try the following in a 
 
 If this setup isn't working -- for example, you can't see any messages on `/tango_pose` or `/odom_visual`, or rviz isn't displaying any movement of the Tango device -- you might find [Troubleshooting Problems Running ROSTango Apps](https://github.com/ologic/Tango/wiki/Troubleshooting-Problems-Running-ROSTango-Apps) helpful.  
 
-If you'd like to try visualizing depth data on Peanut, follow the instructions above, substituting the `tango_depthimage` app for the `tango_vio` app and the launchfile `tango_depth.launch` instead of `tango_vio.launch`.  Instructions for Yellowstone can be found [here](https://github.com/ologic/Tango/wiki/Using-ROSJava-with-Tango-Vio-and-Depth-Data#apps-to-publish-vio-and-depth-data-on-peanut-and-yellowstone).  
+If you'd like to try visualizing depth data on Peanut, follow the instructions above, substituting the `tango_depthimage` app for the `tango_vio` app and `tango_depth.launch` for `tango_vio.launch`.  Instructions for Yellowstone can be found [here](https://github.com/ologic/Tango/wiki/Using-ROSJava-with-Tango-Vio-and-Depth-Data#apps-to-publish-vio-and-depth-data-on-peanut-and-yellowstone).  
 
 Some pictures of Vio running in ROS on the Phone (Peanut):
 
