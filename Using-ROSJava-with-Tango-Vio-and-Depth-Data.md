@@ -40,8 +40,14 @@ Helpful Project Tango sample code (Yellowstone-only):
 
 The `sensor_msgs/PointCloud2` message type contains an `is_bigendian` field, but rviz doesn't display big-endian depth data correctly even when this field is set to `true`.  Since the Java Virtual Machine is big-endian, it's important to be careful of endianness when publishing depth data with ROSJava.  
 
-In the `PointCloud2` message, there's also a field named `fields`, an array of [sensor_msgs/PointField](http://docs.ros.org/api/sensor_msgs/html/msg/PointField.html) messages, containing information about how to read the data in the message.  If `fields` is not set correctly, the message will be misread, producing incorrect depth data.  
+In the `PointCloud2` message, there's also a field named `fields`, an array of [sensor_msgs/PointField](http://docs.ros.org/api/sensor_msgs/html/msg/PointField.html) messages, that contains information about how to read the data in the message.  If `fields` is not set correctly, the message will be misread, producing incorrect depth data.  
 
 When facing baffling errors publishing `PointCloud2` messages, it's sometimes helpful to check the publisher code against the [source code](http://docs.ros.org/api/sensor_msgs/html/namespacesensor__msgs.html#a4e302e86e3c57ba454daa9f0bced8b21) of the [point_cloud_converter](http://wiki.ros.org/point_cloud_converter), to make sure fields like `point_step` and `row_step` are set correctly.  
 
 Those unfamiliar with ROSJava might want to read through the highly useful [Getting Started documentation page](http://docs.rosjava.googlecode.com/hg/rosjava_core/html/getting_started.html), which is a good introduction.  
+
+## Further Helpful Links
+* http://wiki.ros.org/sensor_msgs:  Links to documentation for all ROS depth image and point cloud message types.  
+* http://answers.ros.org/question/118701/displaying-a-point-cloud-in-rviz/, http://answers.ros.org/question/136376/send-pointcloud2-from-matlab-to-ros/:  Example code for setting PointFields.  
+* http://www.ros.org/reps/rep-0103.html:  ROS units and coordinate frame conventions.  
+* http://www.ros.org/reps/rep-0118.html:  Description of depth image representations in ROS.  
